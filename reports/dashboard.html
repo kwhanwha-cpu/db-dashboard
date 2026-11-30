@@ -108,25 +108,25 @@
   <h1>📊 글로벌 마켓 대시보드</h1>
   <div class="subtitle">
     <span style="color:var(--accent);font-weight:500;">2026년 11월 30일 (월)</span>
-    · 데이터 페치: <strong style="color:#fff;">2026-11-30 05:51:33 KST</strong>
+    · 데이터 페치: <strong style="color:#fff;">2026-11-30 11:39:42 KST</strong>
     · <span id="staleness" style="color:var(--muted);"></span>
   </div>
   <div class="market-status-bar">
     
-      <span class="status-chip status-closed" title="09:00-15:30 KST">
-        ⚫ KOSPI · 마감
+      <span class="status-chip status-open" title="09:00-15:30 KST">
+        🟢 KOSPI · 장중
       </span>
     
-      <span class="status-chip status-closed" title="09:00-15:00 KST">
-        ⚫ NIKKEI · 마감
+      <span class="status-chip status-open" title="09:00-15:00 KST">
+        🟢 NIKKEI · 장중
       </span>
     
-      <span class="status-chip status-closed" title="10:00-16:00 KST">
-        ⚫ HSI · 마감
+      <span class="status-chip status-open" title="10:00-16:00 KST">
+        🟢 HSI · 장중
       </span>
     
-      <span class="status-chip status-closed" title="10:30-16:00 KST">
-        ⚫ SHANGHAI · 마감
+      <span class="status-chip status-open" title="10:30-16:00 KST">
+        🟢 SHANGHAI · 장중
       </span>
     
       <span class="status-chip status-closed" title="22:30-05:00 KST (EDT 기준)">
@@ -152,7 +152,7 @@
 
 <script>
 (function() {
-  var fetched = new Date("2026-11-30T05:51:33.926739+09:00");
+  var fetched = new Date("2026-11-30T11:39:42.961562+09:00");
   var el = document.getElementById('staleness');
   if (!el) return;
   function update() {
@@ -186,17 +186,17 @@
 
 <h2 class="section-title" id="exec">📌 시장 요약</h2>
 <div class="panel">
-  <h3 style="margin-top:0;color:#fff;">📴 글로벌 시장 모두 마감 — 최근 마감값 기준</h3>
+  <h3 style="margin-top:0;color:#fff;">[장중] KOSPI 상승 +3.56%</h3>
   
-    <div class="summary-card"><strong>증시</strong> 📴 현재 거래 중인 글로벌 시장이 없음. 아래는 최근 거래일 마감값 — S&P500 +1.69% · KOSPI +0.00% · NIKKEI +2.12% — 위험선호 강화</div>
-    <div class="summary-card"><strong>환율</strong> USD/KRW 1,333.00 (-0.78%), EUR/USD 1.0939 (-0.29%).</div>
+    <div class="summary-card"><strong>증시</strong> [아시아 장중] KOSPI +3.56% · NIKKEI +1.13% · HSI +0.16% ／ [전일 마감] S&P500 +1.69% · NASDAQ +2.39% — 위험선호 강화</div>
+    <div class="summary-card"><strong>환율</strong> USD/KRW 1,335.58 (-0.59%), EUR/USD 1.0921 (-0.47%).</div>
     <div class="summary-card"><strong>금리</strong> 미 10Y 4.936% (+8.8p).</div>
   
   
     <div class="theme">
       <span class="cat">매크로</span>
       <h3>VIX 23.8 — 주의 국면</h3>
-      <p>공포지수가 23.8로 주의 국면을 시사합니다. 달러 인덱스는 104.01 (+0.33%)로 달러 강세 흐름을 보이고 있습니다. CNN F&G 24.9 (extreme fear)와 함께 보면 시장 심리는 공포 우위입니다.</p>
+      <p>공포지수가 23.8로 주의 국면을 시사합니다. 달러 인덱스는 104.14 (+0.12%)로 달러 강세 흐름을 보이고 있습니다. CNN F&G 24.9 (extreme fear)와 함께 보면 시장 심리는 공포 우위입니다.</p>
     </div>
   
     <div class="theme">
@@ -219,8 +219,8 @@
   
     <div class="theme">
       <span class="cat">지정학</span>
-      <h3>WTI $82.82 (-1.03%)</h3>
-      <p>WTI 원유가 $82.82로 -1.03% 변동했습니다. 중동 정세 또는 OPEC+ 공급 정책 변화가 가격에 반영되고 있는지, USD/KRW 1,333.00 환율 흐름과 함께 인플레이션 재가속 리스크를 점검할 시점입니다.</p>
+      <h3>WTI $83.42 (+0.41%)</h3>
+      <p>WTI 원유가 $83.42로 +0.41% 변동했습니다. 중동 정세 또는 OPEC+ 공급 정책 변화가 가격에 반영되고 있는지, USD/KRW 1,335.58 환율 흐름과 함께 인플레이션 재가속 리스크를 점검할 시점입니다.</p>
     </div>
   
 </div>
@@ -246,11 +246,11 @@
           KOSPI
           <span style="color:var(--up);font-size:10px;">🔴</span>
         </td>
-        <td class="num">4,915.68</td>
-        <td class="num ">0.00</td>
-        <td class="num ">0.00%</td>
-        <td class="neutral">·</td>
-        <td class="num neutral" style="font-size:12px;">11-30 05:51</td>
+        <td class="num">5,090.64</td>
+        <td class="num up">+174.96</td>
+        <td class="num up">+3.56%</td>
+        <td class="up">▲</td>
+        <td class="num neutral" style="font-size:12px;">11-30 11:39</td>
       </tr>
     
       <tr>
@@ -258,11 +258,11 @@
           KOSDAQ
           <span style="color:var(--up);font-size:10px;">🔴</span>
         </td>
-        <td class="num">708.99</td>
-        <td class="num ">0.00</td>
-        <td class="num ">0.00%</td>
-        <td class="neutral">·</td>
-        <td class="num neutral" style="font-size:12px;">11-30 05:51</td>
+        <td class="num">731.40</td>
+        <td class="num up">+22.41</td>
+        <td class="num up">+3.16%</td>
+        <td class="up">▲</td>
+        <td class="num neutral" style="font-size:12px;">11-30 11:39</td>
       </tr>
     
       <tr>
@@ -306,11 +306,11 @@
           NIKKEI
           
         </td>
-        <td class="num">58,717.48</td>
-        <td class="num up">+1,218.32</td>
-        <td class="num up">+2.12%</td>
+        <td class="num">59,376.17</td>
+        <td class="num up">+665.06</td>
+        <td class="num up">+1.13%</td>
         <td class="up">▲</td>
-        <td class="num neutral" style="font-size:12px;">11-27 15:25</td>
+        <td class="num neutral" style="font-size:12px;">11-30 11:20</td>
       </tr>
     
       <tr>
@@ -318,11 +318,11 @@
           HANGSENG
           
         </td>
-        <td class="num">22,694.77</td>
-        <td class="num up">+467.89</td>
-        <td class="num up">+2.11%</td>
+        <td class="num">22,731.18</td>
+        <td class="num up">+36.41</td>
+        <td class="num up">+0.16%</td>
         <td class="up">▲</td>
-        <td class="num neutral" style="font-size:12px;">11-27 17:05</td>
+        <td class="num neutral" style="font-size:12px;">11-30 11:20</td>
       </tr>
     
       <tr>
@@ -330,11 +330,11 @@
           SHANGHAI
           
         </td>
-        <td class="num">3,607.71</td>
-        <td class="num up">+130.82</td>
-        <td class="num up">+3.76%</td>
+        <td class="num">3,609.64</td>
+        <td class="num up">+3.15</td>
+        <td class="num up">+0.09%</td>
         <td class="up">▲</td>
-        <td class="num neutral" style="font-size:12px;">11-27 15:55</td>
+        <td class="num neutral" style="font-size:12px;">11-30 11:20</td>
       </tr>
     
       <tr>
@@ -354,11 +354,11 @@
           달러 인덱스
           
         </td>
-        <td class="num">104.01</td>
-        <td class="num up">+0.34</td>
-        <td class="num up">+0.33%</td>
+        <td class="num">104.14</td>
+        <td class="num up">+0.13</td>
+        <td class="num up">+0.12%</td>
         <td class="up">▲</td>
-        <td class="num neutral" style="font-size:12px;">11-28 02:45</td>
+        <td class="num neutral" style="font-size:12px;">11-30 11:25</td>
       </tr>
     
     </tbody>
@@ -373,44 +373,44 @@
       
         <tr>
           <td>금 ($/oz)</td>
-          <td class="num">3,674.60</td>
-          <td class="num up">+3.93%</td>
-          <td class="num neutral" style="font-size:11px;">11-28 02:45</td>
+          <td class="num">3,694.50</td>
+          <td class="num up">+1.51%</td>
+          <td class="num neutral" style="font-size:11px;">11-30 11:25</td>
         </tr>
       
         <tr>
           <td>은 ($/oz)</td>
-          <td class="num">43.91</td>
-          <td class="num up">+9.63%</td>
-          <td class="num neutral" style="font-size:11px;">11-28 02:45</td>
+          <td class="num">44.28</td>
+          <td class="num up">+2.58%</td>
+          <td class="num neutral" style="font-size:11px;">11-30 11:25</td>
         </tr>
       
         <tr>
           <td>구리 ($/lb)</td>
           <td class="num">5.60</td>
-          <td class="num up">+5.04%</td>
-          <td class="num neutral" style="font-size:11px;">11-28 02:45</td>
+          <td class="num up">+1.55%</td>
+          <td class="num neutral" style="font-size:11px;">11-30 11:25</td>
         </tr>
       
         <tr>
           <td>WTI ($/bbl)</td>
-          <td class="num">82.82</td>
-          <td class="num down">-1.03%</td>
-          <td class="num neutral" style="font-size:11px;">11-28 02:45</td>
+          <td class="num">83.42</td>
+          <td class="num up">+0.41%</td>
+          <td class="num neutral" style="font-size:11px;">11-30 11:25</td>
         </tr>
       
         <tr>
           <td>브렌트유 ($/bbl)</td>
-          <td class="num">90.10</td>
-          <td class="num down">-4.77%</td>
-          <td class="num neutral" style="font-size:11px;">11-28 02:45</td>
+          <td class="num">91.08</td>
+          <td class="num down">-4.57%</td>
+          <td class="num neutral" style="font-size:11px;">11-30 11:25</td>
         </tr>
       
         <tr>
           <td>천연가스 ($/MMBtu)</td>
-          <td class="num">3.51</td>
-          <td class="num up">+7.34%</td>
-          <td class="num neutral" style="font-size:11px;">11-28 02:45</td>
+          <td class="num">3.44</td>
+          <td class="num down">-1.35%</td>
+          <td class="num neutral" style="font-size:11px;">11-30 11:25</td>
         </tr>
       
       </tbody>
@@ -423,16 +423,16 @@
       
         <tr>
           <td>비트코인 (BTC)</td>
-          <td class="num">$60,168</td>
-          <td class="num up">+1.43%</td>
-          <td class="num neutral" style="font-size:11px;">11-30 05:50</td>
+          <td class="num">$60,296</td>
+          <td class="num up">+1.64%</td>
+          <td class="num neutral" style="font-size:11px;">11-30 11:35</td>
         </tr>
       
         <tr>
           <td>이더리움 (ETH)</td>
-          <td class="num">$1,662</td>
-          <td class="num up">+1.00%</td>
-          <td class="num neutral" style="font-size:11px;">11-30 05:50</td>
+          <td class="num">$1,668</td>
+          <td class="num up">+1.36%</td>
+          <td class="num neutral" style="font-size:11px;">11-30 11:35</td>
         </tr>
       
       </tbody>
@@ -448,37 +448,37 @@
       
         <tr>
           <td>USD/KRW</td>
-          <td class="num">1,333.0000</td>
-          <td class="num down">-0.78%</td>
-          <td class="num neutral" style="font-size:11px;">11-28 07:05</td>
+          <td class="num">1,335.5800</td>
+          <td class="num down">-0.59%</td>
+          <td class="num neutral" style="font-size:11px;">11-30 11:35</td>
         </tr>
       
         <tr>
           <td>EUR/USD</td>
-          <td class="num">1.0939</td>
-          <td class="num down">-0.29%</td>
-          <td class="num neutral" style="font-size:11px;">11-28 07:25</td>
+          <td class="num">1.0921</td>
+          <td class="num down">-0.47%</td>
+          <td class="num neutral" style="font-size:11px;">11-30 11:35</td>
         </tr>
       
         <tr>
           <td>USD/JPY</td>
-          <td class="num">159.5150</td>
-          <td class="num up">+0.15%</td>
-          <td class="num neutral" style="font-size:11px;">11-28 07:00</td>
+          <td class="num">159.4160</td>
+          <td class="num up">+0.08%</td>
+          <td class="num neutral" style="font-size:11px;">11-30 11:35</td>
         </tr>
       
         <tr>
           <td>GBP/USD</td>
-          <td class="num">1.3099</td>
-          <td class="num down">-0.06%</td>
-          <td class="num neutral" style="font-size:11px;">11-28 07:25</td>
+          <td class="num">1.3085</td>
+          <td class="num down">-0.17%</td>
+          <td class="num neutral" style="font-size:11px;">11-30 11:35</td>
         </tr>
       
         <tr>
           <td>USD/CNY</td>
-          <td class="num">6.6537</td>
-          <td class="num down">-0.15%</td>
-          <td class="num neutral" style="font-size:11px;">11-28 07:05</td>
+          <td class="num">6.6530</td>
+          <td class="num down">-0.17%</td>
+          <td class="num neutral" style="font-size:11px;">11-30 11:35</td>
         </tr>
       
       </tbody>
@@ -665,7 +665,7 @@
 
 <div class="panel">
   <h3 style="margin-top:0;">SPY 옵션 (만기: 2026-11-30)
-    <span style="color:var(--muted);font-size:12px;font-weight:400;">· 기준(KST): 2026-11-30 05:51</span>
+    <span style="color:var(--muted);font-size:12px;font-weight:400;">· 기준(KST): 2026-11-30 11:39</span>
   </h3>
   <table>
     <thead><tr><th>항목</th><th class="num">값</th></tr></thead>
@@ -731,28 +731,28 @@
     </h3>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pM0ZvOEVLYVBQVC1uZExQYi1TeGxwZF9WRVEtb3Rnbk1fdmxpX2JsTVd6aUtZcTBjTV9TMV9OMFFJUTh1VXVvLWw4LUFsa09KcEZCUEI3V3ZIS0lDTGlEV2gxNW1YUTBx?oc=5" target="_blank">[이슈] 日 철강연맹 회장 “도금강판에 국한하지 않을 것”…좁아지는 韓 철강 수출길 - 철강금속신문</a>
-        <div class="news-meta">Sun, 29 Nov 2026 20:30:00 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxRU9MeUZDVm8tV0RyQlFnWTlYVnFjR3JhUk9Hb1h1UWxUX1BQdTFMcGk3Z09HcUxPTDlaVk96a0FOZ3QyZG9BVU1JZ3Z5eU1U?oc=5" target="_blank">반도체 결단과 車산업 방치[뉴스와 시각] - 문화일보</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:37:58 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nVm1xengwc2otb1YtdHRuanBodElqNXN4aG9GNmFTZU9MYjU3eE9xMTE5d3lCRkQxVXVJdS1LS1MzVUFnaDNXUk1qdEp1SjMzamlFV0phNlVFUQ?oc=5" target="_blank">삼성전자, 내년 설비에 100조 써도 372조 남아..반도체 중심 고심 커진다 - 파이낸셜뉴스</a>
-        <div class="news-meta">Sun, 29 Nov 2026 20:10:00 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNTU5vU3VwRjBsR0FPYTNnLS1SM1RkVWxTXzhtSnhtWTZKUUVnM2F0X0hLU1V0ZEhXdFJGMUVSTEM0M1FWTTg0S3VIY1F3cVhTbGlN?oc=5" target="_blank">3분기 바닥찍은 두산테스나…AI 반도체로 체질 개선 - 경제타임스</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:31:41 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE1RWUlIVEhTdmc2ZUw3eGt3cHFoSGgteTFQQU14TzBzSmVSMTNCcDRucDZKQnRUeVZnVURaNGFBZ0hxVU5sUW5WQm9mUi1vVUFReUdwekl0ZXJlMHc3T1dINlR0NXhYWGthMzhsQzFXXzV0b2fSAXdBVV95cUxPM2xuckYxcHhHaHB5NC1vaDEyaFU3ZmFRaGlEQVNuamN2VW5wenE1aFBiejdFWnhRRmR3ZGFNZU5vNHFJb3FWdV9TSjNGTVFQZjVoVXBqYXBBV1dlSzNQWGZraVBDZFFfM2hYVTRjMG1nMkt4MHJiaw?oc=5" target="_blank">AI 부정적 이미지 지우려는 트럼프…반도체·데이터센터 투자 불씨 - 핀포인트뉴스</a>
-        <div class="news-meta">Sun, 29 Nov 2026 20:06:35 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBwYldMQ3Vfb3R0Z05RRENIbzhDTU1SU0dYSkFFWU95YnhFOVczdGZnQUpyYUlKRUVwR0pHWWc2aUFCUDVxbWdUdzJfMHNRVUlRcVI0dU5Nc1M0c3dyUFg0VUJmUTgtTHlJV1E?oc=5" target="_blank">중국산 H형강 반덤핑 5년 연장 확정 - 철강금속신문</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:30:00 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1vUUg1S0xxMDdLbVY1ZXZKbUM1RFhRMlFvZXJHMDhILUVfVFNZUEZnS0RMRmNsWFcwQWpqS2YtS0xMV2JFQ05VVU9DbHdqejdDNG1GQlhlaFItRjcyWnprZG1SRi10QlNVRFhRcmNHQXZCS21I?oc=5" target="_blank">[반도체 정점론] 꺾이는 범용 메모리, 커지는 HBM…K-반도체에 켜진 ‘피크아웃’ 경고등 - 대한경제</a>
-        <div class="news-meta">Sun, 29 Nov 2026 20:00:16 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yaGhPNzZqOFU2dGRQMExmMkprQTd5bUtuVXNFYkZyUVF2NGRUeGozMUE0YWFyMFZEZ3UtaUF4N3pGSThMdUhxbVptNUxuSzQzWmhPQi05dzN0UEd2RnAtT9IBeEFVX3lxTE9PUWlXazZMQnFIT1JnSHFFUW9JaE1kSGtmMlJPVlRHeTVOdzcydjhrMUFBeUE5Z1BMNmdHTVFaZnhwLUlnY3lXX3dzVVpER2s5SEc4T1B1VVpUa0JEWUpoTzA2OFV1b3VqM2dCYWtBNmh5dUFCMEVVQw?oc=5" target="_blank">日스미토모화학, 한국에 반도체 공정 개발 거점 마련…협력 강화 - 뉴시스</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:23:44 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE55TzJKbzJ6WWJlVkx1TVRuMUpzRFRaRy1MRlJUOTFCc0lDQkFlR2hKNmZFVi1lUXBlOUdYWnVpeFFsd2d1bHNKUTNjVFY0SzNnd1ZjNmdteVZCdU3SAWBBVV95cUxOWjl1eXg3aDlzUktpWmpJS3dvV1NVdkJhWGwwcXBLMjE5Rm9fSk96Z0RSVXkySVJ2UnozTktuZlMwLWJjZVJ0WmRtS3AxSkpxX2k4eS1BT3JRNWVkR2JmZmY?oc=5" target="_blank">김민석, 천안서 반도체 소부장 기업 간담회 개최 - 연합뉴스</a>
-        <div class="news-meta">Sun, 29 Nov 2026 20:00:03 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5zYTNDNGpaYm1ZaU1aM0s3bFZJY1VidDRMS3ZVT2lwTFh2SnVvNG05dDJQeHJJZHBHU3liS0NkVGNRTG8xTlBTTmpLdWhMV3hmaXRweE9seHZxSERaQXBqdFVFc1FnVEM4STYxcg?oc=5" target="_blank">산업부, 철강 수입규제부터 반덤핑까지…'통상법무정책' 발간 - 페로타임즈</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:20:28 GMT</div>
       </div>
     
   </div>
@@ -763,28 +763,28 @@
     </h3>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE5TTnA5b2RaQUxYWE0yLTEzVFlJTVd0RkF4UU4yX0NTYWI3WWFQVmFSVkd6NW5jSHJuYVA4dHJZTnd3MnFHd0tPTG9rb2haMmZTMmszWHQ3TGFINFg2ellXTFg0RDhaR0FfT1VwaW9PSUlfZw?oc=5" target="_blank">'협상의 기술' 속 냉혈한 백사…현실에선 M&A로 기업과 동행 - 마켓인</a>
-        <div class="news-meta">Sun, 29 Nov 2026 20:10:03 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IVG0zeXZyQXhrYzhFYU9xLWJ3cnE1YzdDcjBqdTlhcnEzeEE2Z1UzUWxrWmlyQVFza3ZJdEZfVjhjT2oyd1VUMEk2SnpVb3NvZkhIZFhR?oc=5" target="_blank">‘김범수 리더십’ 부활…AI 투자·M&A 잃어버린 3년 되찾는다 - 헤럴드경제</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:28:36 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBBdmRzelQ3dHRVTHlTdk5JUTdvNWFtN3AxMmNIYUgzeDBtUmt3VjU3RjVXWFp2aVhtX3h2OXA5S1R6MmF2bGRWSGYwSVZWNmNlaEJBaDZkZGpiRy1iTG1Dc2xfaXFyN0EtOHRPSHBXeDVxV1Bi?oc=5" target="_blank">[시론] 기업회생 M&A에 등장한 말(馬) 한 마리 - 대한경제</a>
-        <div class="news-meta">Sun, 29 Nov 2026 19:00:12 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJbnJhcHE0eDRLU0JQVGI1d0N3OTIyczRWMHZJaDItakpRcEFYMHo3VndobFNKVWg1bXlEZVRsSXRhcEY3SHhKNDdwTjVFQ3RTdFlaUGJyTFZkdw?oc=5" target="_blank">피노 최대주주, 333만주 매각 추진…美 배터리 규제 대응 - 파이낸셜뉴스</a>
+        <div class="news-meta">Mon, 30 Nov 2026 01:39:56 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9EVzgybFVjWEZRVmhiMTJvSUt4bWl4TU1sZHV2ZWMyTjRqSUVEZGVqRUFzQ2RWcDdfX0M2NnEzLVBUSkcyZk5IYkRUQnpWa3pkZWh3UFlkTWV6a1pSY1hKbEszRjZLUzJZUklR0gFvQVVfeXFMTkJkbDlNQ0ctaVhyNVhfakI0SzFjanJ0WUN4c2dmcVd2WjNlanJ3SkFPV0F6VFc2Vl9XbEhXd3QtTHBjSHlVN0gybDBqb1JobDN1WEtVcDJZYmM4UFcxZ2JzQXY3WGpNTC1LeUZjaU1N?oc=5" target="_blank">보험사 M&A 엇갈린 성적… 기업가치 입증이 관건 - 한국보험신문</a>
-        <div class="news-meta">Sun, 29 Nov 2026 15:00:00 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFB3dXVhLVh3d3NKQ1JJUF9WRWRSUHJvWkdNTml3ZVIxcTZqa0x2N2dReDduMXFrSmUtV3NyQjJERWhCc2pMelNjMy03cmh1cmNPQml6MkVDS2R0SjBUVkdtMWt4b2lkRGpXUjIteVNn0gFyQVVfeXFMTlNvZE9TdDFKWTVqYXJuSmduMzRWOXg1OWQ3U3RwZnBrYVJJMTItZXFsaEV5NFJiQzU2dzhIc2cyYlNXUWZBR0R6M0dYWUlmUVVDdThRdmVhLUIzRm14UzN5SGk2VVdYVFMtQ0RpdzJ4WXpB?oc=5" target="_blank">피노, 최대주주 지분 333만 주 매각 추진…美 PFE 규제 대응 - 팝콘뉴스</a>
+        <div class="news-meta">Mon, 30 Nov 2026 01:34:16 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9tajkyZ1NtQXFBZ05jakdjVjJhaDBWNFRDcG94WldyVFZYcUlUTDVZRmxEWnpGMXpKeEZUUmtkc0syS1Vpb1o2OS1DczRack9oc3Z6b1BxSnAxWDh2VHNMQm9QaktqeHYyclZrVw?oc=5" target="_blank">伊 엔젤리니 테크놀로지스, 오베르소닉 로보틱스 지분 인수 - 로봇신문</a>
-        <div class="news-meta">Sun, 29 Nov 2026 14:53:28 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE51SVQyc0lpbG5UeWFlMm9wR2loN3lrVzV6VE42RHpqaTZSX3Vjek5kdWt5cVhDampsdnpPa3c2OEtFZGRWcG5HcjMwMkdiQlRwMlRTY2h1anlYeFVTNUg1UVhFZlFvQ0dOV0t3eE9nWDVaQQ?oc=5" target="_blank">한화솔루션, 한화첨단소재 매각 추진 보도에 “다양한 방안 검토 중…미확정” - 톱스타뉴스</a>
+        <div class="news-meta">Mon, 30 Nov 2026 01:32:13 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHFidElwT1Uyd0htV2RnMzZRaU9TTy10SzUzcjlPQTRtUDJpSHUzazVOSGduRDloYk1wcWFDdFFYOEZWUjRVTnY0TFQ4Ykd6R2NtZ1hVbmF1dFVSbUVzQWtvX0FqZjRhVmNqZzZqODhtbHpnMG9vN0x2ekdhMFBCdFlfZzcxaVdRMl9ac05Qbw?oc=5" target="_blank">[홈플러스 M&A] 2000억 수혈 넉 달 만에 바닥…이마트 절반 생산성 문제 : 네이버 블로그 - Naver Blog</a>
-        <div class="news-meta">Sun, 29 Nov 2026 09:14:21 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3QVNlcjlmTjZDNENsbGIwYjVDWmJPUUhvWHdFUDROcDNoNzkxVkVNQ1M2Z0NvV0VWajVYX3VJd05rTFpUd2dCcEZ5TGlYVno4R3I3M3FrMmdJcmQtRjlJbA?oc=5" target="_blank">[MD포커스] 증안펀드 20조 키우는데…은행 CET1·배당·M&A 여력은 - 마이데일리</a>
+        <div class="news-meta">Mon, 30 Nov 2026 01:12:49 GMT</div>
       </div>
     
   </div>
@@ -795,28 +795,28 @@
     </h3>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92ekFyUEhISjhCQkpjWTQ2NTJDaXd1TWxudDBQSFY2SlZVdEZiNHhfV04zVUJsQTAxdmFXaVRUTWdaR3FTUkJMbFlSZGUyX01uVUd5R0Vyc1hqN1NBWXdNUVB3VXJzT0E?oc=5" target="_blank">BNK, 삼성생명 잡고 3위 등극…바네사 20점 - 연합뉴스TV</a>
-        <div class="news-meta">Sun, 29 Nov 2026 20:38:00 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE14N0stZFo4MEpuSVN1SzBDdUFVaXhPbzdsc0ZqRFJJVWYxTXRmOG1wdFkwZzFIazdEcHFJWjl2dEhDSTRkOWVHVzZUci0ySkZydFJjMFEtc2VrM29HTXJoUGRrQ3ZrZDA1ZWRv?oc=5" target="_blank">[선한영향력] DB손해보험, 충주성심학교∙ 희귀난치성질환연합회와 ‘아름다운 동행’ 농구관람 행사 개최 - 우먼컨슈머</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:27:17 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9zYjZuemh4UlFuaUV4NFg4NElFNlR6RjFvZG1fdHAyTnJqQXBuWUtYaHI4MnJZS213ZnIwOHN1d09tVV9Va1ZZenpUaGhBM1l1Xzd3UW50S1BVNzBNZC1jQ1NhSEdRYm5PampJ0gFvQVVfeXFMTzYzNGkwSmd5ZDB0XzZiVGczaFZyQmFKZUlOV0JSaXI5U2o3VW4yWmgxR2lkaEtXYVZuZGRuRk5LMkxqMFIzLVNjSlBhcjg1M2ZfcVRXbzZXU196MGdIaHptVzcyRFdZemFOVDRBSk13?oc=5" target="_blank">보험금청구권신탁 수요 증가… “치매·간병까지 확대해야” - 한국보험신문</a>
-        <div class="news-meta">Sun, 29 Nov 2026 15:00:00 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxORUQ2MU5pTTd5TGNPNTNVZVdQeWZtQlh3Z1pjY2FfVGYwb2tBSlR0VUxKTXJJR0hCSzhodkhyVmROTGpFLVZUeTZxSk82U0g4NVZIWl8wRUwwbUNhQ1NxcFl1UjktaV9MM0dONklDNldRU1g5VnFhU3lYRkR6QkFQd3ljZGZaZw?oc=5" target="_blank">신한은행, 삼성생명 수성이냐 vs KB & BNK 반격이냐. 돌풍의 '2강', 우승후보 '2강'이 움직이고 있다 - 조선일보</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:23:00 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9HXzd5VGJhdm0ybTlXejVvRV9UcFhNcUlSY2pBNnptMkpZTGtpWnlfRFA4RU1ZUllDcFJEYmxnbmFEdmstSjA3aG1GNGZ0VGpnazllOEV5Y1V6RHlNZlZPdEJUNWNQVWdidFdz?oc=5" target="_blank">설계사 고객관리 지원 연말행사 풍성 - 보험신보</a>
-        <div class="news-meta">Sun, 29 Nov 2026 15:00:00 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9LNHFiMWoxQVZIVVhLVm1yU1ZzTDlORVpIQzVHOWNzUkI0SzZRMEkzV2ZHWjNwSC1HM3FreGJjWXM5RUFMSWJHREhhR1pSRVhNMHhVT1VqQzUzeEpsQ2NreHpTLUFHU1NzNmlN?oc=5" target="_blank">이석현 현대해상 대표, '포용금융' 확산…불법사금융 피해 예방 캠페인 동참 - 백세시대</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:18:42 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBseG5DeUpTNmgwVW40WHZVek4zS3BHbUpTWDNsb2NUcERwRVNNMzl0QUNGSGxDanh4V2dEV3A5UVVCTThRWC1Gbk1aWnFuazlsbXlFbFlwdW81QkhqZTR5bVlScW9HNll5Sk5v?oc=5" target="_blank">약관·상품설명서 고도화작업 속도 - 보험신보</a>
-        <div class="news-meta">Sun, 29 Nov 2026 15:00:00 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXLVNuQTNBVVdtb2xTRWZNcVdDMS1KaS1vMUw3MTFEY1cwNWR1eTNUbkcxV04xOUVvNFNBTU9pMGp5eVd0dE8zcHNQM19MTTl4QThDTFpxVWRZN3hMVE8wcnBsZWlrUQ?oc=5" target="_blank">보험업계, 개인용 드론보험 개정 출시·‘사람 살리는 금융’ 캠페인 동참·환우 초청 농구관람 행사 실시 - 여성소비자신문</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:18:39 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZSEFuZGxKQktOeDF2ODR2c09sOXVWTmQzdndUU05mSVVLSGNWVnU3a1ZONHBIUW5vYU9NRGEwdzFwb3YydzVIb3NwTVRFb254bDBxMFgwMjBrSnV3a3k2cnJKTkstZzRYYkxn0gFvQVVfeXFMUEI1NjlkMkxGM2NVRXU4QWdlbS1rUzlXN21zeUJIekxSak5LS01HLWhHNWphaDBJMERHTG1GdTB6aXk5d2xsVTduUWdMSE9HTTlaN240RmYwVDRQMGMyMGRydHdBdVNPMVVOWmdMWHc4?oc=5" target="_blank">돌아온 겨울 스포츠… 금융권, 팬심 잡기 경쟁 - 한국보험신문</a>
-        <div class="news-meta">Sun, 29 Nov 2026 15:00:00 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZUF4MmdEdER2aVh6UFFoaTFuMVBBVmJZckpPWlpWUWRYZWcwY2ZsQVpwLVIyY1ViV004UE9DeEh2UklfeWJ6N2FaNUtSTjE5eHF5Tl9jLWlsMG9wRzlSbkNaS0tzdlFnNXF0cjBR?oc=5" target="_blank">[주목 e-보험] "의무보험부터 고가 특수기체까지" 드론 보험시장↑…'배상한도·면책조항' 확인이 핵심 - 이코노미톡뉴스</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:18:16 GMT</div>
       </div>
     
   </div>
@@ -827,28 +827,28 @@
     </h3>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0EzcWd0azRVMlFtbnBvUDY4cl9HUGtTaXE2QV9tcGprXy1iaTVRaGIxY0I2UnlRSi15RmhLdFVkZFJwa21PTDF4dnQ2RjBCZjBjVjJrQ01Td1JHVWlHbkNqWFFzNEtoOFJxR2tIYWJ4Xy1DQUR6aUM4YzFWTDZBblFNT05oc3pBSlJ1TDYyYw?oc=5" target="_blank">한화생명·손보, 나란히 '보험가치' 전면에…조직부터 바꿨다 : 네이버 블로그 - Naver Blog</a>
-        <div class="news-meta">Sun, 29 Nov 2026 03:14:20 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBwU3dpNUI3TTJzT3FFTW5IdmZpZ0ktVjlWVE5qMHVQWklkc1RmMTdYYVZUTVpnX3VZeTU5NE54TEVraUJ4UzN3TG5hTGZpQTI2d19CX0JVWXg5eUs3T2xLSlpwaWxHbW9jSEdLUy01NA?oc=5" target="_blank">[10월 GA 생보사 실적 M/S] 아이에프씨그룹…한화생명 47.2% 선두 유지, 메트라이프·라이나 상승 속 상위권 재편 - 보험저널</a>
+        <div class="news-meta">Sun, 29 Nov 2026 23:35:00 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9lcHFrc2ViWi1qb3Jac0pXWHdPR1BQVGFESUlPN3FtcWRpeW5qd3FLYjhLakxsekFfbTk0U0R1MTgtcHdlUHRCNy1sRW1TTU41Z20zUzBEYVBlVUl6YUhpQnUxWUpFbWR1cGU00gFvQVVfeXFMTkVja0o1UEdGbGJXNnBfREhpMEQ0T21qelVFYmZOcml4OUg4cEtUQ2s4UG9NOFpFVGZjUFVUcjhPVC04ZTJSRUpSZzVlel9yc2VqR3liemRackFUd2Jpdy1fUndQUEVaQjR2TF9lcVdR?oc=5" target="_blank">한화생명, 암경험청년 치료 이후 삶까지 챙긴다…3년간 380여 명 참여 - 더퍼블릭</a>
-        <div class="news-meta">Sun, 29 Nov 2026 00:02:14 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5DVjhLYTgwLXQ5SmZ3UXZucXl6YmNNWWlIRVhnVk9kMVdXYXdOdXZfajZVMDVHZkZFT1kxV2ZPcTJza0RfTlhrWFFiYnV5M1BoeVI3ejVvYjVadG9vWUY1akxxV0FyVElTbDB6M2E4SQ?oc=5" target="_blank">[10월 GA 생보사 실적 M/S] 유퍼스트…한화생명 나홀로 20%대 1위, 메트라이프·라이나·신한 상위권 재편 - 보험저널</a>
+        <div class="news-meta">Sun, 29 Nov 2026 23:00:00 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE12bTNkaFIydVJGTS0wWElYbk0tcFh3STdfekZBZ2FuSmZjYWMtNlIwdzZ0b0NIXzA5SVZjbGZPcFg1cmxUNWlBbVZXeW9XTGVPazR3OWFyX3NpdFNXTkpjcDByLXJUd210RnlwZXNfY0FyWTZK?oc=5" target="_blank">조선 3사 수장 인사…‘잘나갈때 바꾼’ 삼성重, ‘그대로 가는’ 한화오션, ‘역할 나눈’ HD현대 - 대한경제</a>
-        <div class="news-meta">Sun, 29 Nov 2026 20:20:26 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE12Zi1rbUNnMV9ldXlZN21YS3BjQ3JHQ0VtbVZGZ3pmMzA5cTVEN3RSNUpiU25nRm05cXpSS3lvbTUyNUdDOGV2NnAtX3VyR09wTWJndXdTOWZuSmxVY1RGWtIBeEFVX3lxTE54N0ZHSVhyUVpVbU53ejIwWVNVRXZDRWlYQVFzc3VoVmpRQ1ROS0xsdk04Ym9MOTdqa0hES2NEdGhEZ1Raa0ZNMWp5UkJDOFlTVS1jTmMxY2YyeGpiQUFtWG9EZDZWV0JiN1NmeWRmN25tSXdnRUNGNw?oc=5" target="_blank">한화투자증권, 중개형 ISA 순입금 이벤트…최대 100만원 혜택 - 뉴시스</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:28:04 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5IdVg4V1ZjcGhFNEItc2VNejU5OWtubW9kZnFYXzZqVGRlOElsYUM5VDJRbzVvUDhoc3ZxQWd2QUxvVGk0eUZjWW9hOWRLbXBUN2ZxenZkSzlhUUVjc3ZmdmpXLWkzd1c2d1ZhTDU5X1ZnbW_SAXdBVV95cUxNazVPa2x1ajJLX3pTcDFZR2lFV0Fya3FDOENTeWlJQkFzYTBzQzV3QWRpd0VJMkFWX19JTFBYcjhXbEotVTVOdlNRaU1QWEE2Q2FRS1RDaS15dHIxTjBUaDFaMnBaT3pxbjJqT2hsaUt1MEVmOHkxVQ?oc=5" target="_blank">XRP 0.90달러 사수에 운명 달렸다…우리기술투자·한화투자증권도 촉각 - 핀포인트뉴스</a>
-        <div class="news-meta">Sun, 29 Nov 2026 20:20:07 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5ybGpBR0Rtc1RlcEt5OUJXNWR5UThfVG1URWxBb0RCaTJlMEpkR3lPTUxRZzZjV19obDdkNDdqVjBFQjVzS202RUt0eDhDQXBlRzBMdzBIUU5WdWwzTXJpUVVFSVJrSklnQzZHSnN0TQ?oc=5" target="_blank">한화투자증권, 중개형 ISA 고객 유치 나서… 순입금 규모 따라 최대 100만원 혜택 - Korea IT Times</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:26:49 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2tiUllReEdOWW0xclQwVFQ3cnplMzFMTDNmaE1aVHFyRkIxcEQ0cEtjUWthendvMjNSMTZ5dDAyeFNoWWM0X2VUZENzbENxbVFELUYtMnNxWm91WGFXd29kdzhPc1dQS0NrZHZXdm5XalNEWFdSSnN3OFVLRWl6ZVdPTktDTk5QaF93TG1Dcw?oc=5" target="_blank">우주 종합 솔루션으로 글로벌 시장 공략나서 - 조선일보</a>
-        <div class="news-meta">Sun, 29 Nov 2026 15:45:11 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE9od1JwSTZHTjBmYkN5RGRPR0REUUw4ZXk3YkJYSTZmZS1KUUVnSEVLWVlZNlVHOXpMcTd2UUpReTU2OHFZWjZKb2tXTDZZNml4YWQ0RzBFMERtM2ZzMVU0cXRqWS1RVkFqMHlld21mWElobW_SAXdBVV95cUxOaTJmVlFGaWs4TEJFa3RXVGhoRExyZlVfR3MyRzBTbzJ4bVAyQ1pUSE1KZHowdjROSDJUTEhSSHlUZ0FYdG9hNzlBSnc3WUpMUy05REpST2UzLVdycHRhUFFrYW9jSWhYZVM2ZVhUYU5HZTlVN0tqQQ?oc=5" target="_blank">해양환경공단, 한화오션과 무인도서 해양정화 협력 - 핀포인트뉴스</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:22:24 GMT</div>
       </div>
     
   </div>
@@ -859,28 +859,28 @@
     </h3>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTm93ZXVIU2xkNzc0UE1lTTNNc3JGY05Pc3NIeWF4bWhER1hnR3RFMnE3WGdGOUZZempNREp2bTdVS1Q4NDNpUWxtdVk1LXNoSzVjR2ZXRWxKcUhDckFweWpLNkhuU05GLVJOaVh6c0ZHeEJfRmtoODdGcTFIZGxJekdOMnJTYl9FaTBz?oc=5" target="_blank">Fidelity Total Bond ETF Q3 2026 Commentary - Seeking Alpha</a>
-        <div class="news-meta">Sun, 29 Nov 2026 16:38:00 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTUw5WUdOWTVIY29uVzYtSmF6SW5PZ3lHdWxPNjNybDdTdjJKMDlWS2ZQNGhhX2Yya2h4LWVhaTJwSUlRTEc0bHdhOTBkZEJjUHc0TGNyakNYQUVod0xXQjBMSFRteTVadzc4RVU0ZlhXeHE4d2VYRVcyaUpFZXdRNlRmbWtKeGN1U3djWnJZYjdIcDI2TzRvTEVDN1Z6Zkt3aTFpX3p5UWF3WmQzQ1I2Y2ZENUw1WkFFZ1dVYkFaNXlCbHhTNnVhbmg5SU9DblBwYUhGUFZuaHgtSk0?oc=5" target="_blank">PIMCO's EAR Fund Discloses Australian Fixed Income Portfolio Including ABS and Corporate Bond Holdings - Kalkine</a>
+        <div class="news-meta">Mon, 30 Nov 2026 02:18:52 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdjNqQWN0cEJsMU1sN3lrNldwZHR5UUxWTWJ3ZnJSdVcyclZTSnphUnVZUVlzcmF4ekVfOElleVJTZDVubms5SW00czY0Z21udERndGI2SUhuTTFlQThURGZPMFM2aC1aZUF0TnFiVzM5UFNDZHFNMWhQTHZLOUlwUW80Q0d5STFwY2QxbWlCN01KZlRHXzBIY3RsdllIbHRGckEtOXJXZUhkVzVuMG12UWVsc0NyV0pNbHVwaGQzXzVlWk90bHRYcXNqek1TZEZRaDJPbV9HUGJRVWJlVi1LYnpWbEozZV9EQXZsY3lXWmRkLWVO?oc=5" target="_blank">The S&P 500 Just Had Its First Correction Since 2025. History Says Don't Panic. - The Globe and Mail</a>
-        <div class="news-meta">Sun, 29 Nov 2026 16:32:12 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQTHh3YlgwY2ZXMl9wbFQ4VUdNMWpOOFVsdzFZbmFHZEwxdXJLeUdoR0NpV0RmSE1vVEJoMDFPTmtUY3c5eWdMSU0xeF9SbVQ4N3FoQ0pMQnliVU51LWFHNHg1TkQtWl9JMENoWndpUDVRRmlreG9pQXNoU3JSN25ILVlSSUN3SkloQmZjWUtzWm51VkxO?oc=5" target="_blank">Fidelity Municipal Income Fund Q3 2026 Commentary (FHIGX) - Seeking Alpha</a>
+        <div class="news-meta">Mon, 30 Nov 2026 01:25:00 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMickFVX3lxTFBLRXkxMUlmZGxOanJlUEM2MS1Ic0RQcTI4LXVxZGZkdmNTYmxnWmlIZDJibFQ3VWNrSEJqQ3V0V2pyc1BiRmtUUXdLRGlucnpxWWtObUtVdmxCWVRxRlVHWXNMWDRQUXk4TThBWjA2Rmk3UQ?oc=5" target="_blank">BlackRock's tokenized fund arrives in Hong Kong with $100M - Bit2Me News</a>
-        <div class="news-meta">Sun, 29 Nov 2026 12:00:00 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPanB4eFJENi1EVkZwUW9EQVY0cmZoR0FvTE5RVGxrbHBhVnVMeWZSaTZJY2U5YWlCMGpIazVkUUpGN2lnX085a29XYjBhSE5qZFlWY0xlZkQtR09zbElYbVhBeVlBbndXdHZSZlAxQnFyX19vY2dNazV2UWpveURNcE9nLTZyX0Itb3FWaWE4dXFjOE91RURLWWtZUXM3X0xVOEE?oc=5" target="_blank">BlackRock Systematic Multi-Strategy Fund Q3 2026 Commentary (BIMBX) - Seeking Alpha</a>
+        <div class="news-meta">Mon, 30 Nov 2026 00:15:00 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOZG9TRGVhSTdYbThLaDQybWFZT3pDZ0Rod0hPeWhZZ3RnTmY5ckVWazJZNFNrZFB6dm9SMHJ6cEs2dktXbjFHdnJITXBKVXMtM0pwSE0tVVkzeVdQbVNkTHl4SnlhUzBUMmgwRkc3YXBvejJZbGVoV21sQks2bDlNdzNPTm1vNUcwbjRXWlNoOUlwUHB1?oc=5" target="_blank">Schwab's dividend ETF leads in yield and payout growth in 2026, outpacing Vanguard's funds. - Pluang</a>
-        <div class="news-meta">Sun, 29 Nov 2026 11:27:25 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPajZsYV9Gd1puUEJoamJ6NXUtV3FScHJsc0lidXdQbjBkSmhxR2daVnhNR2FvclJzMTlhdXJkN250MzFjTVJlZUdMVG8zX3RsRWE4cXNWU2RoQ0VVRGlSSElia3NTUTV1RkQ1RjFIWEVsMnRMOFdTNzZYUzJFd2pjaGpZTmFIUjRxclA1T3Bxbmwxa2M0bVppaklEOXhLZ2VqOHc?oc=5" target="_blank">Chainlink to end support for 11 blockchains' CC... - Pluang</a>
+        <div class="news-meta">Sun, 29 Nov 2026 23:35:42 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQnhkVkR1MFIySWcwSzlFUTBqcVU3VG9LWkdBanJ5WmtLWG5BQVZab1E2NEtNWDVQNjcyMTN6ZXVKOFVGYTg0SDNjdURCYlB1aG9NSlZHWktTQ1pBVW1FWWlubHdsUHkxTlJSSlctU3NVQVVBQU9DTmNJM1VIc0dMNDY1YUZOUkd1VlBkWGQzYk9POFlnMk15VlhLSXFVYXhNVkFWemc2NDJvVk1ySGRHYndZTGtTTWM2bUxrUUY2OHVMbTBPY3A5b01FXzFpNFVESERjUmxVVGJ6ZUVhSl9aUDlPTGtvSGdD?oc=5" target="_blank">Precision Trading with Vanguard Information Technology Etf (VGT) Risk Zones - Stock Traders Daily</a>
-        <div class="news-meta">Sun, 29 Nov 2026 11:04:01 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPTVpwZV9LZzNacktMVFNwTmhOdlJ6VXRKTk5zNjdVYlEydU1XMkV1MzhxajNKR3FWalE1WEo5dm4yRk1BM1RDR0gtcVphRzg5SzVOdEZsM1hKVnQySmExU2xiVEhPQ2ZKSVFiUWZZa3FKOTNselZRM19CeERGV25rNnhMQ2pxVUdLWFJLMExZRFZ6MlpfU2RLUHNJMmQtM2M?oc=5" target="_blank">BlackRock's Bitcoin ETF sell-off drags Bitcoin price below $60,000 amid record outflows. - Pluang</a>
+        <div class="news-meta">Sun, 29 Nov 2026 23:35:41 GMT</div>
       </div>
     
   </div>
@@ -888,7 +888,7 @@
 </div>
 
 <footer>
-  글로벌 마켓 대시보드 · 데이터 페치: 2026-11-30 05:51:33 (KST)
+  글로벌 마켓 대시보드 · 데이터 페치: 2026-11-30 11:39:42 (KST)
   · Sources: Yahoo Finance (~15분 지연), Naver Finance, CNN, Google News RSS · Powered by Claude
   · 수동 갱신 모드 — 자동 새로고침 비활성
 </footer>
