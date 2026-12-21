@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<title>글로벌 마켓 대시보드 | 2026-12-21</title>
+<title>글로벌 마켓 대시보드 | 2026-12-22</title>
 <style>
   :root {
     --bg: #0d1117;
@@ -107,8 +107,8 @@
 <header>
   <h1>📊 글로벌 마켓 대시보드</h1>
   <div class="subtitle">
-    <span style="color:var(--accent);font-weight:500;">2026년 12월 21일 (월)</span>
-    · 데이터 페치: <strong style="color:#fff;">2026-12-21 16:50:33 KST</strong>
+    <span style="color:var(--accent);font-weight:500;">2026년 12월 22일 (화)</span>
+    · 데이터 페치: <strong style="color:#fff;">2026-12-22 02:51:24 KST</strong>
     · <span id="staleness" style="color:var(--muted);"></span>
   </div>
   <div class="market-status-bar">
@@ -129,8 +129,8 @@
         ⚫ SHANGHAI · 마감
       </span>
     
-      <span class="status-chip status-closed" title="22:30-05:00 KST (EDT 기준)">
-        ⚫ S&P500 · 마감
+      <span class="status-chip status-open" title="22:30-05:00 KST (EDT 기준)">
+        🟢 S&P500 · 장중
       </span>
     
   </div>
@@ -152,7 +152,7 @@
 
 <script>
 (function() {
-  var fetched = new Date("2026-12-21T16:50:33.899473+09:00");
+  var fetched = new Date("2026-12-22T02:51:24.962834+09:00");
   var el = document.getElementById('staleness');
   if (!el) return;
   function update() {
@@ -186,41 +186,41 @@
 
 <h2 class="section-title" id="exec">📌 시장 요약</h2>
 <div class="panel">
-  <h3 style="margin-top:0;color:#fff;">📴 글로벌 시장 모두 마감 — 최근 마감값 기준</h3>
+  <h3 style="margin-top:0;color:#fff;">[장중] S&P 상승 +0.55% · VIX 17.6</h3>
   
-    <div class="summary-card"><strong>증시</strong> 📴 현재 거래 중인 글로벌 시장이 없음. 아래는 최근 거래일 마감값 — S&P500 +1.48% · KOSPI +2.72% · NIKKEI +1.53% — 위험선호 강화</div>
-    <div class="summary-card"><strong>환율</strong> USD/KRW 1,333.58 (-0.39%), EUR/USD 1.0685 (-0.43%).</div>
-    <div class="summary-card"><strong>금리</strong> 미 10Y 4.979% (+0.8p).</div>
+    <div class="summary-card"><strong>증시</strong> [미국 장중] S&P500 +0.55% · NASDAQ +0.38% · DOW +0.43% ／ [마감] KOSPI +2.72% · NIKKEI +1.53% — 글로벌 동반 강세</div>
+    <div class="summary-card"><strong>환율</strong> USD/KRW 1,333.47 (-0.40%), EUR/USD 1.0701 (-0.28%).</div>
+    <div class="summary-card"><strong>금리</strong> 미 10Y 5.011% (+3.2p).</div>
   
   
     <div class="theme">
       <span class="cat">매크로</span>
-      <h3>VIX 17.4 — 안정 국면</h3>
-      <p>공포지수가 17.4로 안정 국면을 시사합니다. 달러 인덱스는 106.33 (+0.04%)로 달러 강세 흐름을 보이고 있습니다. CNN F&G 40.4 (fear)와 함께 보면 시장 심리는 공포 우위입니다.</p>
+      <h3>VIX 17.6 — 안정 국면</h3>
+      <p>공포지수가 17.6로 안정 국면을 시사합니다. 달러 인덱스는 106.18 (-0.11%)로 달러 약세 흐름을 보이고 있습니다. CNN F&G 39.9 (fear)와 함께 보면 시장 심리는 공포 우위입니다.</p>
     </div>
   
     <div class="theme">
       <span class="cat">금리경로</span>
-      <h3>미국 10년물 4.979% — 상승</h3>
-      <p>미국 10년물 금리가 4.979%로 전일 대비 +0.8bp 변동했습니다. </p>
+      <h3>미국 10년물 5.011% — 상승</h3>
+      <p>미국 10년물 금리가 5.011%로 전일 대비 +3.2bp 변동했습니다. </p>
     </div>
   
     <div class="theme">
       <span class="cat">섹터로테이션</span>
-      <h3>커뮤니케이션 주도 (+2.58%) — defensive 신호</h3>
-      <p>S&P500 섹터에서 커뮤니케이션이(가) +2.58%로 가장 강세를 보였고, 헬스케어이(가) +0.16%로 가장 부진했습니다. 순환주 주도는 방어주 회귀로 해석되며, 섹터 간 격차 2.43%p가 시장의 방향성 베팅 강도를 나타냅니다.</p>
+      <h3>커뮤니케이션 주도 (+1.47%) — defensive 신호</h3>
+      <p>S&P500 섹터에서 커뮤니케이션이(가) +1.47%로 가장 강세를 보였고, 필수소비재이(가) -2.11%로 가장 부진했습니다. 순환주 주도는 방어주 회귀로 해석되며, 섹터 간 격차 3.57%p가 시장의 방향성 베팅 강도를 나타냅니다.</p>
     </div>
   
     <div class="theme">
       <span class="cat">수급</span>
-      <h3>SPY P/C Ratio 0.780 — 중립</h3>
-      <p>SPY 옵션 거래량 기준 P/C Ratio가 0.780로 중립을 시사합니다. Max Pain은 $710로, 현재가 $727 대비 -17.4달러 격차가 있어 옵션 만기(2026-12-21)까지의 단기 자석 효과를 주시할 만합니다.</p>
+      <h3>SPY P/C Ratio 0.962 — 중립</h3>
+      <p>SPY 옵션 거래량 기준 P/C Ratio가 0.962로 중립을 시사합니다. Max Pain은 $721로, 현재가 $731 대비 -9.9달러 격차가 있어 옵션 만기(2026-12-21)까지의 단기 자석 효과를 주시할 만합니다.</p>
     </div>
   
     <div class="theme">
       <span class="cat">지정학</span>
-      <h3>WTI $80.63 (-0.76%)</h3>
-      <p>WTI 원유가 $80.63로 -0.76% 변동했습니다. 중동 정세 또는 OPEC+ 공급 정책 변화가 가격에 반영되고 있는지, USD/KRW 1,333.58 환율 흐름과 함께 인플레이션 재가속 리스크를 점검할 시점입니다.</p>
+      <h3>WTI $81.19 (-0.07%)</h3>
+      <p>WTI 원유가 $81.19로 -0.07% 변동했습니다. 중동 정세 또는 OPEC+ 공급 정책 변화가 가격에 반영되고 있는지, USD/KRW 1,333.47 환율 흐름과 함께 인플레이션 재가속 리스크를 점검할 시점입니다.</p>
     </div>
   
 </div>
@@ -250,7 +250,7 @@
         <td class="num up">+139.86</td>
         <td class="num up">+2.72%</td>
         <td class="up">▲</td>
-        <td class="num neutral" style="font-size:12px;">12-21 16:50</td>
+        <td class="num neutral" style="font-size:12px;">12-22 02:51</td>
       </tr>
     
       <tr>
@@ -262,7 +262,7 @@
         <td class="num up">+12.27</td>
         <td class="num up">+1.64%</td>
         <td class="up">▲</td>
-        <td class="num neutral" style="font-size:12px;">12-21 16:50</td>
+        <td class="num neutral" style="font-size:12px;">12-22 02:51</td>
       </tr>
     
       <tr>
@@ -270,11 +270,11 @@
           S&P500
           
         </td>
-        <td class="num">7,302.84</td>
-        <td class="num up">+106.24</td>
-        <td class="num up">+1.48%</td>
+        <td class="num">7,341.73</td>
+        <td class="num up">+40.40</td>
+        <td class="num up">+0.55%</td>
         <td class="up">▲</td>
-        <td class="num neutral" style="font-size:12px;">12-19 05:55</td>
+        <td class="num neutral" style="font-size:12px;">12-22 02:50</td>
       </tr>
     
       <tr>
@@ -282,11 +282,11 @@
           NASDAQ
           
         </td>
-        <td class="num">24,885.75</td>
-        <td class="num up">+465.57</td>
-        <td class="num up">+1.91%</td>
+        <td class="num">24,981.70</td>
+        <td class="num up">+93.52</td>
+        <td class="num up">+0.38%</td>
         <td class="up">▲</td>
-        <td class="num neutral" style="font-size:12px;">12-19 05:55</td>
+        <td class="num neutral" style="font-size:12px;">12-22 02:50</td>
       </tr>
     
       <tr>
@@ -294,11 +294,11 @@
           DOW
           
         </td>
-        <td class="num">49,595.67</td>
-        <td class="num up">+621.88</td>
-        <td class="num up">+1.27%</td>
+        <td class="num">49,787.84</td>
+        <td class="num up">+213.21</td>
+        <td class="num up">+0.43%</td>
         <td class="up">▲</td>
-        <td class="num neutral" style="font-size:12px;">12-19 05:55</td>
+        <td class="num neutral" style="font-size:12px;">12-22 02:50</td>
       </tr>
     
       <tr>
@@ -318,11 +318,11 @@
           HANGSENG
           
         </td>
-        <td class="num">22,222.25</td>
-        <td class="num up">+215.61</td>
-        <td class="num up">+0.98%</td>
+        <td class="num">22,214.80</td>
+        <td class="num up">+208.16</td>
+        <td class="num up">+0.95%</td>
         <td class="up">▲</td>
-        <td class="num neutral" style="font-size:12px;">12-21 16:35</td>
+        <td class="num neutral" style="font-size:12px;">12-21 17:05</td>
       </tr>
     
       <tr>
@@ -342,11 +342,11 @@
           VIX
           
         </td>
-        <td class="num">17.39</td>
-        <td class="num down">-2.99</td>
-        <td class="num down">-14.67%</td>
-        <td class="down">▼</td>
-        <td class="num neutral" style="font-size:12px;">12-19 06:10</td>
+        <td class="num">17.62</td>
+        <td class="num up">+0.23</td>
+        <td class="num up">+1.32%</td>
+        <td class="up">▲</td>
+        <td class="num neutral" style="font-size:12px;">12-22 02:35</td>
       </tr>
     
       <tr>
@@ -354,11 +354,11 @@
           달러 인덱스
           
         </td>
-        <td class="num">106.33</td>
-        <td class="num up">+0.04</td>
-        <td class="num up">+0.04%</td>
-        <td class="up">▲</td>
-        <td class="num neutral" style="font-size:12px;">12-21 16:40</td>
+        <td class="num">106.18</td>
+        <td class="num down">-0.11</td>
+        <td class="num down">-0.11%</td>
+        <td class="down">▼</td>
+        <td class="num neutral" style="font-size:12px;">12-22 02:40</td>
       </tr>
     
     </tbody>
@@ -373,44 +373,44 @@
       
         <tr>
           <td>금 ($/oz)</td>
-          <td class="num">3,669.00</td>
-          <td class="num down">-0.24%</td>
-          <td class="num neutral" style="font-size:11px;">12-21 16:40</td>
+          <td class="num">3,642.20</td>
+          <td class="num down">-0.97%</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:40</td>
         </tr>
       
         <tr>
           <td>은 ($/oz)</td>
-          <td class="num">43.03</td>
-          <td class="num up">+0.65%</td>
-          <td class="num neutral" style="font-size:11px;">12-21 16:40</td>
+          <td class="num">42.33</td>
+          <td class="num down">-0.96%</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:40</td>
         </tr>
       
         <tr>
           <td>구리 ($/lb)</td>
-          <td class="num">5.51</td>
-          <td class="num up">+2.33%</td>
-          <td class="num neutral" style="font-size:11px;">12-21 16:40</td>
+          <td class="num">5.48</td>
+          <td class="num up">+1.82%</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:40</td>
         </tr>
       
         <tr>
           <td>WTI ($/bbl)</td>
-          <td class="num">80.63</td>
-          <td class="num down">-0.76%</td>
-          <td class="num neutral" style="font-size:11px;">12-21 16:40</td>
+          <td class="num">81.19</td>
+          <td class="num down">-0.07%</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:40</td>
         </tr>
       
         <tr>
           <td>브렌트유 ($/bbl)</td>
-          <td class="num">87.62</td>
-          <td class="num down">-2.67%</td>
-          <td class="num neutral" style="font-size:11px;">12-21 16:40</td>
+          <td class="num">88.08</td>
+          <td class="num down">-2.16%</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:40</td>
         </tr>
       
         <tr>
           <td>천연가스 ($/MMBtu)</td>
-          <td class="num">3.49</td>
-          <td class="num down">-2.32%</td>
-          <td class="num neutral" style="font-size:11px;">12-21 16:40</td>
+          <td class="num">3.50</td>
+          <td class="num down">-1.93%</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:40</td>
         </tr>
       
       </tbody>
@@ -423,16 +423,16 @@
       
         <tr>
           <td>비트코인 (BTC)</td>
-          <td class="num">$45,936</td>
-          <td class="num down">-1.01%</td>
-          <td class="num neutral" style="font-size:11px;">12-21 16:50</td>
+          <td class="num">$44,921</td>
+          <td class="num down">-3.20%</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:50</td>
         </tr>
       
         <tr>
           <td>이더리움 (ETH)</td>
-          <td class="num">$1,522</td>
-          <td class="num down">-1.18%</td>
-          <td class="num neutral" style="font-size:11px;">12-21 16:50</td>
+          <td class="num">$1,481</td>
+          <td class="num down">-3.86%</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:50</td>
         </tr>
       
       </tbody>
@@ -448,37 +448,37 @@
       
         <tr>
           <td>USD/KRW</td>
-          <td class="num">1,333.5800</td>
-          <td class="num down">-0.39%</td>
-          <td class="num neutral" style="font-size:11px;">12-21 16:50</td>
+          <td class="num">1,333.4700</td>
+          <td class="num down">-0.40%</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:50</td>
         </tr>
       
         <tr>
           <td>EUR/USD</td>
-          <td class="num">1.0685</td>
-          <td class="num down">-0.43%</td>
-          <td class="num neutral" style="font-size:11px;">12-21 16:50</td>
+          <td class="num">1.0701</td>
+          <td class="num down">-0.28%</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:50</td>
         </tr>
       
         <tr>
           <td>USD/JPY</td>
-          <td class="num">161.7160</td>
-          <td class="num up">+0.14%</td>
-          <td class="num neutral" style="font-size:11px;">12-21 16:50</td>
+          <td class="num">161.6470</td>
+          <td class="num up">+0.09%</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:50</td>
         </tr>
       
         <tr>
           <td>GBP/USD</td>
-          <td class="num">1.2774</td>
-          <td class="num down">-0.14%</td>
-          <td class="num neutral" style="font-size:11px;">12-21 16:50</td>
+          <td class="num">1.2772</td>
+          <td class="num down">-0.16%</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:50</td>
         </tr>
       
         <tr>
           <td>USD/CNY</td>
           <td class="num">6.7055</td>
           <td class="num up">+0.00%</td>
-          <td class="num neutral" style="font-size:11px;">12-21 16:50</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:50</td>
         </tr>
       
       </tbody>
@@ -491,23 +491,23 @@
       
         <tr>
           <td>5년물</td>
-          <td class="num">4.818%</td>
-          <td class="num up">+0.013p</td>
-          <td class="num neutral" style="font-size:11px;">12-19 04:55</td>
+          <td class="num">4.854%</td>
+          <td class="num up">+0.036p</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:35</td>
         </tr>
       
         <tr>
           <td>10년물</td>
-          <td class="num">4.979%</td>
-          <td class="num up">+0.008p</td>
-          <td class="num neutral" style="font-size:11px;">12-19 04:55</td>
+          <td class="num">5.011%</td>
+          <td class="num up">+0.032p</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:35</td>
         </tr>
       
         <tr>
           <td>30년물</td>
-          <td class="num">5.372%</td>
-          <td class="num up">+0.008p</td>
-          <td class="num neutral" style="font-size:11px;">12-19 04:55</td>
+          <td class="num">5.401%</td>
+          <td class="num up">+0.029p</td>
+          <td class="num neutral" style="font-size:11px;">12-22 02:35</td>
         </tr>
       
       </tbody>
@@ -522,64 +522,64 @@
 <div class="grid-2">
   <div class="panel">
     <h3 style="margin-top:0;">S&P 500 섹터 등락률
-      <span style="color:var(--muted);font-size:12px;font-weight:400;">· 기준(KST): 12-19 05:55</span>
+      <span style="color:var(--muted);font-size:12px;font-weight:400;">· 기준(KST): 12-22 02:50</span>
     </h3>
     <table>
       <tbody>
       
         <tr>
           <td>커뮤니케이션</td>
-          <td class="num up">+2.58%</td>
+          <td class="num up">+1.47%</td>
         </tr>
       
         <tr>
           <td>에너지</td>
-          <td class="num up">+2.35%</td>
-        </tr>
-      
-        <tr>
-          <td>임의소비재</td>
-          <td class="num up">+2.01%</td>
-        </tr>
-      
-        <tr>
-          <td>기술</td>
-          <td class="num up">+1.70%</td>
+          <td class="num up">+0.62%</td>
         </tr>
       
         <tr>
           <td>산업재</td>
-          <td class="num up">+1.44%</td>
+          <td class="num up">+0.30%</td>
         </tr>
       
         <tr>
-          <td>필수소비재</td>
-          <td class="num up">+1.26%</td>
+          <td>임의소비재</td>
+          <td class="num up">+0.05%</td>
         </tr>
       
         <tr>
           <td>금융</td>
-          <td class="num up">+1.22%</td>
+          <td class="num up">+0.01%</td>
         </tr>
       
         <tr>
-          <td>소재</td>
-          <td class="num up">+1.04%</td>
-        </tr>
-      
-        <tr>
-          <td>유틸리티</td>
-          <td class="num up">+0.59%</td>
-        </tr>
-      
-        <tr>
-          <td>부동산</td>
-          <td class="num up">+0.20%</td>
+          <td>기술</td>
+          <td class="num down">-0.09%</td>
         </tr>
       
         <tr>
           <td>헬스케어</td>
-          <td class="num up">+0.16%</td>
+          <td class="num down">-0.19%</td>
+        </tr>
+      
+        <tr>
+          <td>유틸리티</td>
+          <td class="num down">-0.30%</td>
+        </tr>
+      
+        <tr>
+          <td>소재</td>
+          <td class="num down">-0.54%</td>
+        </tr>
+      
+        <tr>
+          <td>부동산</td>
+          <td class="num down">-0.69%</td>
+        </tr>
+      
+        <tr>
+          <td>필수소비재</td>
+          <td class="num down">-2.11%</td>
         </tr>
       
       </tbody>
@@ -587,33 +587,33 @@
   </div>
   <div class="panel">
     <h3 style="margin-top:0;">VIX 기간구조
-      <span style="color:var(--muted);font-size:12px;font-weight:400;">· 기준(KST): 12-19 06:10</span>
+      <span style="color:var(--muted);font-size:12px;font-weight:400;">· 기준(KST): 12-22 02:35</span>
     </h3>
     <table>
       <tbody>
       
         <tr>
           <td>VIX 9D</td>
-          <td class="num">14.20</td>
-          <td class="num down">-27.10%</td>
+          <td class="num">15.42</td>
+          <td class="num up">+7.91%</td>
         </tr>
       
         <tr>
           <td>VIX</td>
-          <td class="num">17.39</td>
-          <td class="num down">-14.67%</td>
+          <td class="num">17.62</td>
+          <td class="num up">+1.32%</td>
         </tr>
       
         <tr>
           <td>VIX 3M</td>
-          <td class="num">20.20</td>
-          <td class="num down">-8.22%</td>
+          <td class="num">20.25</td>
+          <td class="num down">-0.20%</td>
         </tr>
       
         <tr>
           <td>VIX 6M</td>
-          <td class="num">22.30</td>
-          <td class="num down">-4.46%</td>
+          <td class="num">22.42</td>
+          <td class="num up">+0.45%</td>
         </tr>
       
       </tbody>
@@ -625,14 +625,14 @@
   
   <div class="panel">
     <h3 style="margin-top:0;">시장 심리 — CNN Fear &amp; Greed
-      <span style="color:var(--muted);font-size:12px;font-weight:400;">· 기준(KST): 2026-12-19 08:59</span>
+      <span style="color:var(--muted);font-size:12px;font-weight:400;">· 기준(KST): 2026-12-22 02:46</span>
     </h3>
     <table>
       <tbody>
-        <tr><td>현재</td><td class="num"><strong style="font-size:18px;color:var(--text);">40.4</strong> · fear</td></tr>
-        <tr><td>전일 종가</td><td class="num">32.0</td></tr>
-        <tr><td>1주일 전</td><td class="num">27.8</td></tr>
-        <tr><td>1개월 전</td><td class="num">29.9</td></tr>
+        <tr><td>현재</td><td class="num"><strong style="font-size:18px;color:var(--text);">39.9</strong> · fear</td></tr>
+        <tr><td>전일 종가</td><td class="num">38.6</td></tr>
+        <tr><td>1주일 전</td><td class="num">25.8</td></tr>
+        <tr><td>1개월 전</td><td class="num">18.6</td></tr>
       </tbody>
     </table>
     <div style="color:var(--muted);font-size:11px;margin-top:8px;">
@@ -643,14 +643,14 @@
   
   <div class="panel">
     <h3 style="margin-top:0;">시장 지표
-      <span style="color:var(--muted);font-size:12px;font-weight:400;">· 기준(KST): 12-19 05:55</span>
+      <span style="color:var(--muted);font-size:12px;font-weight:400;">· 기준(KST): 12-22 02:30</span>
     </h3>
     <table>
       <tbody>
         <tr>
           <td>Baltic Dry (BDRY ETF)</td>
-          <td class="num">$14.52</td>
-          <td class="num up">+0.62%</td>
+          <td class="num">$14.89</td>
+          <td class="num up">+2.34%</td>
           <td class="up">▲</td>
         </tr>
       </tbody>
@@ -665,22 +665,22 @@
 
 <div class="panel">
   <h3 style="margin-top:0;">SPY 옵션 (만기: 2026-12-21)
-    <span style="color:var(--muted);font-size:12px;font-weight:400;">· 기준(KST): 2026-12-21 16:50</span>
+    <span style="color:var(--muted);font-size:12px;font-weight:400;">· 기준(KST): 2026-12-22 02:51</span>
   </h3>
   <table>
     <thead><tr><th>항목</th><th class="num">값</th></tr></thead>
     <tbody>
-      <tr><td>SPY 현재가</td><td class="num">$727.39</td></tr>
-      <tr><td>Call 거래량</td><td class="num">791,348</td></tr>
-      <tr><td>Put 거래량</td><td class="num">617,076</td></tr>
+      <tr><td>SPY 현재가</td><td class="num">$730.94</td></tr>
+      <tr><td>Call 거래량</td><td class="num">3,320,004</td></tr>
+      <tr><td>Put 거래량</td><td class="num">3,192,676</td></tr>
       <tr>
         <td>P/C Volume Ratio</td>
         <td class="num">
-          <strong>0.78</strong>
+          <strong>0.962</strong>
           <span class="neutral">중립</span>
         </td>
       </tr>
-      <tr><td>Max Pain Strike</td><td class="num"><strong>$710</strong></td></tr>
+      <tr><td>Max Pain Strike</td><td class="num"><strong>$721</strong></td></tr>
     </tbody>
   </table>
   <div style="color:var(--muted);font-size:11px;margin-top:8px;">
@@ -731,28 +731,28 @@
     </h3>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iYktqb05BOE43QWhZd1VZdnJTRUtEZHV1NjFxbkxCVmdQUlBJQ05MZWFQQzROcHZVQlVocFNzMnBleXo2N19MWEVJbmxwRWs5SGp5TDRlalZza2hiWm5wY1FHaWl2ZmRi0gFuQVVfeXFMUG9Wdm1TSUo2NnZ6TzRZNG5vanZqMGIyTUxIQTVLMWFOV2MxMFo0c1piMFJCWEdqUDN1ZkxDMFVFSzBXeU1GTGhyUXhaMUJqWk9rRFZlQ0NmWGtlazR0OXhzazZlZkRuT3h0UTZhZHc?oc=5" target="_blank">반도체 수출 호조에 코스피 2.7%↑…5300선 문턱 - 머니투데이</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:45:51 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9MVDVqNXlCdkYzMU5WMUhCS1B5Vkk5NDhFeHRMVjQ4cHQzV25HSFVpUDJFUzNJN1A1dHBfZnlNNFZzdnZJa1BJNmZDWTd5ZXlCd0g2SVlkU2Z0NzFpQ3l0OHQ0SkFPajFDbjNPc1o3TQ?oc=5" target="_blank">[알고보니] 대한민국은 왜 반도체 강국이 됐을까? - 강릉뉴스</a>
+        <div class="news-meta">Mon, 21 Dec 2026 17:19:44 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1VR3VjdW1hZjA1ZU5FeUtJa2t5ekZrMEM1SE1nVlpQOTBRYk9oMVdacWdJVXdhNGtsdXZ4S3VRTEJJVFAyeW1IVHBNUTI1QXFHYmUxd3VMM3pxejdsY20wNWM1MG1ITUI2Tktz?oc=5" target="_blank">퀄리타스반도체, 에이디테크놀로지에 7억 규모 반도체 설계자산(IP) 라이선스 - FA저널</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:43:05 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtaEJkdjJVVlNmQjluSkUzMjM5ZEhZNlB1T1VxOG1hVVdZUE1Bc25vUEdEZkg2YXVfbUNxUDBaWE5YWUpjWXFIZlFwT2ZTNXpScVVYVTlRUFFVQ2xFRnF0Qk9LRQ?oc=5" target="_blank">中, 美상원 반도체 수출통제법 통과에 반발…"단호히 조치할 것" - 조세금융신문</a>
+        <div class="news-meta">Mon, 21 Dec 2026 17:12:08 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1INDl2Z242dS00WXFrYTJQSjFqejBnYlFaZmtOV2pCQUNvQ0lQTmNyNXhxX18xcFFmeDFuLWJGcFJVbTBwVldiTk1uMHBMc3BsRGQ4aGpmeGJYclNZdFQydFQzOXA?oc=5" target="_blank">이재용, 삼성 배터리 품은 제네시스 ‘GV90’ 구매…재계 총수 중 처음 - 매일일보</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:40:50 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UZ0p0bnduaTNHVnl0aTh4bWxERGptcjY3VzBuQzZraTBtMF9oRjlWR1B2ekl6OEJkYUVmS0lHaGNFNXg1NGhtR09FMndyTDIyV1Y4bmpiR1ZhaWs3d0tKYWFqd0hlREF50gFuQVVfeXFMT0lZaEhWTWNINzZMOE16NG1SanE0cGRVNUNXS1hIVkFNV2lzTzhSSGUwNTZ0endrUWRGa0t1UFBXbTJzYzA1ZktXRDYwSlE1R3AyNDZTc2xaVlZFUzJqMnJOMVJzaUltcG8wX0RKMHc?oc=5" target="_blank">드디어 빛 보는 엔비디아 물타기…반도체 하락 베팅은 하루만에 -27%[서학픽] - 머니투데이</a>
+        <div class="news-meta">Mon, 21 Dec 2026 16:54:18 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9Jd244eVdIbXd6QjRXNS1NeWpkdnpVSzdsMDFCYWVVWGg5dk8tOXdaNGpmeDNMMVFWWU9xZ3F2djY3XzFhYWQ1ZTIzZE9Rc2FOQXFaVnlBSHhsakZ5blJCeXZXWGp1dTBPaDJ5MFZWRzc?oc=5" target="_blank">경기도의회 남종섭 의장, 도의회 반도체 특위 구성과 맞물려 반도체 기업·지역 상생 과제 점검 위한 현장 행보 - 산경일보</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:38:47 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1lVXJhZ0cyNUlSczM3blF0LU0yV1lxMkhQN3JzVDdZQVRmWGNUc3BKRDNIbXA0Xzh1NlhfNnN0NkdvTEpEdjFVZTVfTkZlZDlxNjg5eTdWc1ZSemgwWHllbFA1eXdKQ0JFZ2Zn0gFwQVVfeXFMTmU3Slc1cXZObFlZN2tOWkhrVE9lUGJyNjNoSzB1RnRaeHIxcXBvd0JEdXhiY2ZJMUNTQXpDTk44LUlfbklqTXdkVW5aN0hlcXAyb3NBd0lmQmktTWRyZVgxeWZQaEN3ckptNjd6VzhLUA?oc=5" target="_blank">12월 중순 수출액 789억달러 '역대최대'…반도체 237.3%↑ - 머니투데이</a>
+        <div class="news-meta">Mon, 21 Dec 2026 16:18:23 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBIeE9IT3o3ckhuN2xsbENGd2ZNYy1iaVI2QTh1d3pSNWgwbWdNc0lkUEFSLXR2cWR1TVRiWEJ6d0ZqNEUyMmNDWFRPcnV4Mjg5OEY0em9LYjR3bm5MQUlGeVJRYXB2c01VVnc?oc=5" target="_blank">산타랠리 가나, 반도체 수출 호조에 코스피 5300 목전 - 비즈워치</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:38:02 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kczBrdzdDN0JZUmdQMkdBMU91bWljMTNFWndFa0pIREtfTmllY3JMN1NYWnpNbWphaGpjMTZxaWlNdVd4Y19SdjFJMGRYbHZGYjdFWVl2dFVFdw?oc=5" target="_blank">성탄절 카드 대신 날아든 청구서 폭탄…'K배터리' 줄도산 공포 - 한국경제</a>
+        <div class="news-meta">Mon, 21 Dec 2026 15:51:00 GMT</div>
       </div>
     
   </div>
@@ -763,28 +763,28 @@
     </h3>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE8wa29aWWo0aDh6dW1FZ1JIcXd6NXZVd3A2R0dhN0dsNkktb053RGRGN2tlb0JDV1BDXzZOcW5FM1RQSWNYYzd5OWJMbVFVb0dCZ1AwNkRQOWpPT3ZDdlRodG84U2sta1VCYlZ5RHhfank1YldEVy1lcGpIUUdPZw?oc=5" target="_blank">F&F, 테일러메이드 매각으로 1조3000억원 회수 전망…한화투자증권 "자사주 소각 적절" - m.thepowernews.co.kr</a>
+        <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE8wa29aWWo0aDh6dW1FZ1JIcXd6NXZVd3A2R0dhN0dsNkktb053RGRGN2tlb0JDV1BDXzZOcW5FM1RQSWNYYzd5OWJMbVFVb0dCZ1AwNkRQOWpPT3ZDdlRodG84U2sta1VCYlZ5RHhfank1YldEVy1lcGpIUUdPZw?oc=5" target="_blank">F&F, 테일러메이드 매각으로 1조3000억원 회수 전망…한화투자증권 "자사주 소각 적절" - 더파워</a>
         <div class="news-meta">Mon, 21 Dec 2026 02:01:54 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtaXBjdGQzTVUxeWY3SXRxUEtiN1dPbHZxZVdET2pERmVmbGl4LU9ILVpmVnpGd2VGcDZPTG5Udl9NbGpJSW9EYXMtYlVXd3VQdjZjQ1IxQnh6Sy1tUjlOcEZoaF9kS2s?oc=5" target="_blank">SKT·SK네트웍스, 연말 맞아 T 멤버십 혜택 확대·FSK L&S 지분 인수로 AI 물류사업 강화 - 여성소비자신문</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:40:22 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkLXZWbF8ydTdHdEpZSktBYktTZS1qcmg0MVNndEpqZFVUOW5vUnlnUkt6Y3VlQmpfQlJ5QTFRMGJ0OUpHSVlRdVE4bHpFV3Fj?oc=5" target="_blank">日 노무라, 가상자산 투자 손실에 레이저디지털 매각 추진 - 블루밍비트</a>
+        <div class="news-meta">Mon, 21 Dec 2026 17:14:50 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBfV3doS2M5dFMwanVPOFNfcVJEODZMSnVmai01V01icnkya0pOR2c1R0Zzc29UaERycjdyZUVkdHhRamRBM2JRMXNDNE9WUTFWNmlPbExVc3B0VUVuMUVvOTJnNnZMV0M4UWc?oc=5" target="_blank">[이준수 회계사의 딜 포렌식] 6,000억 원 사업을 팔려다 1조6,000억 원 청구서를 받은 이유 - 한국M&A경제신문</a>
-        <div class="news-meta">Mon, 21 Dec 2026 06:19:51 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE1WR2lHWFVKQldwNWNCMGVkd2FiUUZYMm1SSFlsVFFQQV9WX0stWGpUWVRLS2NZNG5tRGtpSXV0OV9xaFZUMzBXcGxmUjU5dGk3U202S3R3d3dNZ1FSMEZEMXZveVBzUzh5aWxsS3pUOW9EcWZMbnBnU9IBeEFVX3lxTE1WR2lHWFVKQldwNWNCMGVkd2FiUUZYMm1SSFlsVFFQQV9WX0stWGpUWVRLS2NZNG5tRGtpSXV0OV9xaFZUMzBXcGxmUjU5dGk3U202S3R3d3dNZ1FSMEZEMXZveVBzUzh5aWxsS3pUOW9EcWZMbnBnUw?oc=5" target="_blank">서장훈, 양재 이어 홍대 빌딩도 매각 추진…2채 매도 희망가 650억 - 뉴시스</a>
+        <div class="news-meta">Mon, 21 Dec 2026 12:08:54 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9uSFg0OW04M3BWNVpNOWo5ejlyc3FvUkdrZmRqRWZ4ZlZXMk1HMjluT2ZseUpOd0dUbFYzWUFHZFFuekFIdnl6LXlBeTExOG1pVG1sS2pXQmlDa2xxQ0swaFU2RjZWanpqWlY1Z3FrREXSAXRBVV95cUxOc1kwYjN3a3BLcDlvcGtqS2g5dHVxN2lSRlRwcHRjSldjczQ3d2RMV2Y5ZzlWS0VFSGRmQkpya19YakNlTlZOSVJ5WGxlMk5fTjh1VE45RnNDVzJuN2pmcG5FckJjMThlcnV2Nngzdk9UNUVvRA?oc=5" target="_blank">하이트진로, 부당지원 유죄 7개월 만에 오너 3세 M&A에 250억 투입 - 산경투데이</a>
-        <div class="news-meta">Mon, 21 Dec 2026 05:53:09 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vdHpldGRRcnI4M0NaU1lmTGVLcDdwYnN0NW11RE5kZGI2OWVXbk9vX2xaaU9QWk54ZzVKTW8zZlJJZ3pKcHVoS01YbUFTOEEwdGpFYTVJQjA?oc=5" target="_blank">[코조 외식 뉴스 #49] 츠카다 농장의 에이피(AP), 후쿠오카의 푸만랩(FoomanLAB) 16개 점포를 10억 7,200만 엔에 인수. '지방의 번성점을 산다' M&A 전략의 제1호 안건｜佐藤こうぞう - note</a>
+        <div class="news-meta">Mon, 21 Dec 2026 10:18:31 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBfdUR1cHRxWU1WaTJSM25nVlQ0SDFoZFU0bUNWWk1ZbUtLUVlyUm1NM0otaFQzRlRMQ25tLWlSOUtRZk5nTWhoUUxQNnJ3aGtTT0EtSE1tdmh3RnQwamZKM3N0ZmZFdWY2YXfSAW9BVV95cUxNenktdkZwcTA0dW1Gc0s4cmF5UlJha0lscV9GNWNYajNfMGxNckJfNkpzQlhWc05ZMnI5SjhhWHJBVU1kT2tqcjdlMEpsRDZZQllmd2hzM0QwTDBFV2hhaDhjbGxZSC05SFl4NUN5R0E?oc=5" target="_blank">K-바이오 첫 적대적 M&A '기로'…산업 재편 신호탄 되나 - 머니투데이</a>
-        <div class="news-meta">Mon, 21 Dec 2026 05:48:25 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBPa3hKcFI3UnItc1RlZm5CbnpXTkJ4TWlLeTJqemZ1ZzBsSXJqZUNiTWR3TmJTQ28zV1BKS2pPSkk5eXV0R05WME9WUkxVTkhPX1ByaEdCczBtYVMyNU42cm5QY0hqRVhGdWhzVw?oc=5" target="_blank">[제9회 대한민국 강소기업 대상] 정진세림회계법인 투자·M&A 전문 자문으로 기업 상생·동반성장 견인 - 중소기업신문</a>
+        <div class="news-meta">Mon, 21 Dec 2026 10:17:14 GMT</div>
       </div>
     
   </div>
@@ -795,28 +795,28 @@
     </h3>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE43WG1FcnlmZW1fVEFtV0ZITDRpYlhraGFXUmlqNjh0VDhuaE1ET083X25XUmRuRXpDN3JiUzRRMkN2UDVzUEFYQTNLUmpKQkVaN2hyT1RyR1gyTlJtY2VkdV9kQ3hwWUpTMm1xZG96X0lMcXfSAXdBVV95cUxOa0JOSExNM1pxMjlqTUJSUUY1WS1QcmpkdnFDYkxXZ0lCNlhQeG1Ea1JpMnZSWDNXS1pOZGROZDJkdmlMWjR1elMtTVRjOHR2SWQzZmhFczluc2tWQTQzR1hDcjYwQTVPRTgxeldacU1fLUc0NlU3cw?oc=5" target="_blank">현대해상, 지역사회 봉사 공로로 ‘대통령표창’ - 핀포인트뉴스</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:37:45 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9GOG9Yckt1dlBidHM3WmJfMEJ4UGF2YkF0d0ZCcHVYa0hxY1Bld3dDM0I2d0NpcndqWEwzMEQzaVN4N2FMdk5rd0xIM3ZhQ19JeHo4X0JPbmQ2bUEyZkNGLThoZDJTXy0ycTRR?oc=5" target="_blank">인천스타트업파크 TRYOUT 실증사업을 통해 DB손해보험–인천 관내 스타트업 3개사 보험 연계 서비스 실증 마무리 - 한경매거진</a>
+        <div class="news-meta">Mon, 21 Dec 2026 14:43:00 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1SVXhoRGhGRjZiSkJSX0ZxR1F5NUFtaUNkRTItZHhSTXlRM0VDMWFYRlJXN2lPSWVuek9pdVdyaVQwZ3VaMTJ0Q0MzR3A3UmNGeC1XeDBjOHdlVW5udTFtZTlacmo2dl8xUFFYVC1QUWFxVG1NTlE?oc=5" target="_blank">[오늘의 보험] 삼성화재·ABL생명·현대해상 - 파이낸셜리뷰</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:36:12 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMipARBVV95cUxNNFlmUWE4MV95Y09RTXRyX3N6MTdWeF80djJ3Rmk3SG1ZVm9MSmluaXpzOHdYM2c1UHN1aEJTcjE4UTU1eWtyMzBlLVhTS1NFc0JINF9SME8zQUlPNW9xQ3ktQmFyVmtTMWtCTUo3aEpRemcwemdLWmxqVVpwdXpWei1KbWpka3d2VE5wcTBzRnJuMUFjenFzbUo5aE41bzFCRU9aYV9YNVF4TVQxWlI5MEZzMVN5aUJfMTN5SEhhaWU0enlqdzNpU0VqVDFicmtMOFNXYWRLaGFPb3ROT1dtZV9KdkNiNXBvMkQza1pWQlVsSlFJbE93QUVWa0Y1RDFia3FkUExJcVF2WjVKaDFhOWxmeXhWaW5JY0ZGTmFOaE0xWm4zMWx5Q09RTGFObkVTWHE0WU82SERSOHFma0F5SFl0aENadTlTQ3dfQTFFX3BrLXJTeld4SGhXS01Vd3d3aHVDQUVualN1S0t4c3haM0x4TjBtZGkwLVU0aWJCdHlSWDZZd2N5eEp6RFhfV3lrRmp5c0VsaEpCYVlrVzZUUUpQXzcxNi0zazZlOTZ5b3ZITjlha2Q5ald5ZjlZTXJrWTNTTV9TeUhZMFljRFVqYVZnZmFTaHg0cEk5Q1daN2k3TWtOYzMyNnRYaDlydklFcnVQeVNFVlNBUTBoRVVlQ1p4MVdxSnA3RmlTalY0UEpoM29wcWVmVHR6dTk0ZmNRenFYeg?oc=5" target="_blank">사진=농협손해보험 - 전자신문</a>
+        <div class="news-meta">Mon, 21 Dec 2026 14:20:18 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE0xNGMwUUUybFhwRnEzU2toZ2o0V3NOeXpSSk5GNDdsaUY3MlpDUTJwa1B2VU92X0pnQXBWT0doLW92RFFfaUEwaURXVEJuQ3hiei1GUnhRd2xrVDhqZkFBWVgydGR3SEw3U3pN?oc=5" target="_blank">현대해상, '대한민국 자원봉사대상' 대통령표창 수상 - 백세시대</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:35:31 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE56R29RbDhGTURLaU1fTXRBRUFDT29YSi1JTUtOUjlCRmxQcHdWTTNBWlBpOGN3SzJBWHlzbVRhdjMybzlrdmlYTWppcw?oc=5" target="_blank">삼성생명 우리은행 잡고 3연패 탈출…이해란 22점 - 재경일보</a>
+        <div class="news-meta">Mon, 21 Dec 2026 14:01:07 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KTmlfUEYycVFHbXBKYzVtUlNyd1JfX08tVzFNWjBQSVhSZTFEYVM3aEUxVFFDSGd0RENLLXNCbGxVUWZaNnplbm9pQkdVQ2dyRk0xaUlPWWJlZXVFd0dv?oc=5" target="_blank">현대해상, 대한민국 자원봉사대상 대통령표창 수상 - 스마트투데이</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:30:00 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1XV1BQZlRQa2JNTHNpUERlbzZpbzZfY01YeFU2blI5a2ZqbGhMVGFCenVVTl84aUdPZjFmbVBTcXBzd3hyeERtNHVtVTNkRF9pQm92eFNSSlR6dTJTWkx0bEdqMlFGVjM2aF9DWnZncWk?oc=5" target="_blank">현대해상, 대한민국 자원봉사대상 대통령표창 수상 - 코리아리포트</a>
+        <div class="news-meta">Mon, 21 Dec 2026 12:30:30 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE92TW9HVEdVeWdNVG9lMWVEZXpwNS1iWWttc0REejBUV0IzcXAzUlpTelc5RW5GQmNENFVnZTQtaTUzS2F2N2ZzeklvR1J0UmtlWHRmaUU5M211M0dGUDVRTkxHRzFOUTlKU19nZ3F0cw?oc=5" target="_blank">현대해상, 20년 넘게 이어온 지역사회 나눔… 자원봉사대상 대통령표창 수상 - Korea IT Times</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:28:46 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5UcWl2eDJGNThwN2dURTlULUJyaVpBVFVNenlHZE1XSHVsaHdUZ2NtaXJyZ3Z5SmU3OThEQ0xOaElleDRhWEJGcVF6VUEzdGhyQmJrMjZjWERqOFNKdURyMzRkaHFQVzFFVmt0RW53?oc=5" target="_blank">코스피, 2%대 상승에 5300선 육박...현대차, 삼성생명 등 상승 - 이코노뉴스</a>
+        <div class="news-meta">Mon, 21 Dec 2026 12:30:00 GMT</div>
       </div>
     
   </div>
@@ -827,28 +827,28 @@
     </h3>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBfN2U2Z1d5OE90NVNPOGlwemR4NWN4MXQxeHVnQXNDRlhYQUp2UVVKMGhZR3IyVmswTllvM01tWlBiZ2g4NUpzVEw0bk5CRjdjSU5HVTZHZGJoZFR6NVMwLVZTaDdocXJ0U01uRDVCZUk5d2c?oc=5" target="_blank">신한투자증권 "한화생명 현대해상, 해약환급금준비금 개선되면 배당 재개 가능" - 비즈니스포스트</a>
-        <div class="news-meta">Mon, 21 Dec 2026 00:12:05 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMilgVBVV95cUxORFdOSzR2bU1rRUhmTDN6LWk4SGhyblVmUGJ2eUtoTUptMmZRTnZjbnlhVWtsQmlNSFpqRFVyb0hHRkxPZ055MXNOVUM3M0dQNkxKbDJnWG9Zdzh5QW1JbXI5ckNqN2RPZnRlV2FmeFdra0MtM0J2QXhXSkN4ZUJYN09aQzdQQWRXVmZvbC1MZm81Q0FJVWtxNHFJMl9CMy00ckFxdnZaSUJrZHZpaVI1SFY4Vlo2ZnAzVEZhcGlwYXBSSDh3LUpKSmxBRE1zZU45ZnUxWEwteHprb1MzSzBGdTZuRy1RcDlIRVh4OUtseE16empxbFFBNDQxRnRXSTloWUVGRG9XYXZBN0JwanM5eDRId3JXVFZzblB3amJ2cTFxaE1ZeUdua2JqWldHTkk2cHVmRFQ0SXU4eVVqUThWTDYtX2J5QWVWWWhFWVJlTXJhYnN0ejdjLWtBbFk3LTI5WUkxOWxCWVpfalYtd2dLT1pTMS1BYWFVNF9leDFlYmtyMFFmblQ3d2dsTW1OMWJfdC1fa2p3MmhFRTdhb2dPdGZ2aEdkM1JUZ19sY0hidWxrUWRfTEU0M0U0WTc4a0hQQWlBN2V5UGxzVjJfOVRaOFZzUnJ4NDVTUlp0SDJWTFZyd2ZKS3JuTHZvQVJkR2hIcFdKbmRVYUJZR1lrYWdDRWRjbHB1MXJsbENhOWpMMjY5QWREYmFkTlNRNlNIcEFNcVAtMm5OU001d21jd1UyVlZ0WEdILU9rMGlKTDY4N0VNV0w2ZFVMNlpGZzVxVk5pT0ZVQ1F2TS1qZVVoc0NyMmg5NEhxOFpSNVNCQXk5RlplbEgxeEJoZHd5Y3ZtVWFtZ1VOU2JyUlcyaWt3Qkp0WTlZOWVJdw?oc=5" target="_blank">김동우 한화에어로스페이스 차장 - 전자신문</a>
+        <div class="news-meta">Mon, 21 Dec 2026 12:48:58 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE54Uk5kVFlZTExFNklHZzVHRDFyQWdUZDdqbU1FSDBjaXJmbEt6U09LQk4wTmRHWGh4ZVUycG82OWtaeXRMdW41MWxORW9NLXJmbEZ3SFNwd3h0UQ?oc=5" target="_blank">한화오션, 자회사 오션이앤아이에 347억원 출자… 누적 투자액 1600억원 돌파 - 브릿지경제</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:40:00 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoRVk5Sll5NFE4V3kxX3c1TWlOVHl5aXVBRlA5NEJMMEktSzctSmh2MkU4Y3NWV1UzZDF5TndkYmU2eWZ6SGtXSmY3RFJXeEkyS1R3VzRLZVNHNFg2ZGdBS9IBb0FVX3lxTE05QVBQYXRwOU8tRlNJOTAteTgwVlhpWEVkdDdEOXk2b244cU0yN214NlJHbE1HejFlcHdxSlF4LWY5anJVeGNFdjRsb1c4aGxrel80Q2ZkeC10TkF0cHBtVzFsSG5ybm1DOXpxUDFoRQ?oc=5" target="_blank">국방 AI 납품기업에 데이터 이력관리 의무화 제안…한화시스템·LIG D&A 영향권 - 토요경제</a>
+        <div class="news-meta">Mon, 21 Dec 2026 12:36:04 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5BNHVVeWxlWFhxSmhkcnVfc2tQSUZ4R2FVYkY4aThYZFNyWGFkSFZLdzJqWXB1YUhRQ3Myd0xhcHhsWkFHR1hxaGVxbkVXMml3ZGFHcEJpVkQzeGt5SnR0NDduRHdKSnRqVWFhX0V6aG5sV0dG?oc=5" target="_blank">한화에어로, 방사청과 8612억 규모 '천호' 3차 양산 계약 - 파이낸셜포스트</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:37:09 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGdHNmZDU2RGellOcEJmSHNqODBKXzlxcFlRMUt3NDdmYjNyQXdHZHNhQndwY1pTT1NPdzlCSjlCUmlnU3JTYUVFWGRxUWZRekJwQkxyU2tyTWdQQ2hhRVZzTjJtb1R5b3lEY05XaVp4RndXRlFMbGNzZUZxRUlOZFVDTF8?oc=5" target="_blank">한화시스템, 적군 위치 실시간 공유하는 전투장비 양산…2028년 군 배치 - 글로벌이코노믹</a>
+        <div class="news-meta">Mon, 21 Dec 2026 12:27:20 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBILUQxejBmdFZRMDdnN29mUzVKNVBTdGxPUHItaWdVMC1GRndpV0otU0ktejZscVRvVGlCTXl1bGd2S3UwM3JuOWdQTjNnRzVuaWhxblhMcHgydjQySnhmWkk5RUkwdw?oc=5" target="_blank">한화오션-다쏘시스템, 조선산업 AX에 맞손 - 디일렉</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:32:51 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE8tMHJic3VHc2FGaVQ2Y0dLLXpvSDctbjYwTWtoUkp4MkhHZkNkUVFyTjZJM25lb2hFSnB1ZHFkMHdWVzRvLW1vNUVKVUQtOGJ3bkhmZENfamNqM2dhUk5qVnYtaGJjWjdwdUEwZi0zOXAtZw?oc=5" target="_blank">한화에어로스페이스, 8,612억 대공포 양산 수주 공시…주가 11.48% 급등 69만9,000원 - https://www.newscenterkorea.com/</a>
+        <div class="news-meta">Mon, 21 Dec 2026 11:52:47 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTFAwSFBNbzNVbmkyUUtkR1ZaLW92b0lkQWw4eEhVTC0xamU4S2FpWmxhYkctOWpmOFdydDM0ZmQ3OWI2WHFnWFhlemE1UV9yYVlka0ppTVUxeEg2ak91ZVpqX2xBRk03M0t4NUtqSHRsQXp1cU1IVnlLRmNUdw?oc=5" target="_blank">한화오션, 23억8871만원 규모 자기주식 처분 결정 - 디지털투데이</a>
-        <div class="news-meta">Mon, 21 Dec 2026 07:20:03 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMickFVX3lxTFB0UTJSV3dKT0trNFc4UTdCWWhwSk85RDhvTnREU1FqMHViNTFIeUd6WDFOQmlxQmltdmNXVUNFcm5wdk1NTnh5WlN5YV83RUpySnQ4cXBjV3RieHd1RzgzQUpMMDkxbW9ZNy1Na0lKeG9lUQ?oc=5" target="_blank">거제시보건소, 한화오션 일대서 금연·절주 캠페인 진행 - 웹이코노미</a>
+        <div class="news-meta">Mon, 21 Dec 2026 11:14:24 GMT</div>
       </div>
     
   </div>
@@ -859,28 +859,28 @@
     </h3>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwOEVxM29PQ1ZPQlNjN0pwa3UwZVBLVWF3Vnpxby0wU0NQOFlXd1hTTUNxamZwMW5MNGNMQ3FKai1RVGxYNC1xMlVqenptSzQ1cnMyZQ?oc=5" target="_blank">Goldman Sachs Launches BlackRock IBIT-Linked Note Offering Up to 23% Annual Interest - bloomingbit</a>
-        <div class="news-meta">Mon, 21 Dec 2026 06:40:51 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlltZGk0VmVxRWg3WFBraUlrLWZLVHZhcjVwWmhBeTZoY3NjclVtdUdiRm1hLXFsWi1tejhyREZ2TlBKWl9aUTFWUjRyQjNhWW8xWG11U08zTXBpRXB4RHJua2lGZ2MzUHNydWhnMmlEeElyQ1lrRTMxUTRvcTdKd1Z3ODZEVk9LMjZEejNmbUNLS3ItdkwxaURGQlU?oc=5" target="_blank">How Systematic Investing Can Elevate Active ETFs & Portfolios - ETF Database</a>
+        <div class="news-meta">Mon, 21 Dec 2026 16:59:00 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MelotMlFucThSN2lVQUZiaXcxYzdsaWhHN3RwcXRFdHlQLU1vbXMtbXJKNDAtM0QwanduNWdWSXJ1YVFpV05Ock92ZERUa2xwLVZMRDNZRQ?oc=5" target="_blank">BlackRock's Korea-focused ETF selling adds to won volatility - The Korea Herald</a>
-        <div class="news-meta">Mon, 21 Dec 2026 06:05:39 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPT3pzQVE2WGdtaWVoUFdOVDJRRzRvZG55NmhqSE1EdVF4UWNsQmhhWDh1SjAzMjliTXg5WjZOYUNHa3B1SG10LWhiYTVSSU5Qd2NCRUt0ZjhhUGFWeFREUElmOEg5Q2ZwTzRSaUVFcFB0cWJieWctaS1wTFlUelZCLU5KeVVEV21yNkdrVFNWa2tJdHVVZ24waV9YY25Nc0pqYXc?oc=5" target="_blank">BlackRock Portable Alpha Solutions Fund reports $2.67B sold to 14 investors in new Reg D 506(b) notice - Crowdfund Insider</a>
+        <div class="news-meta">Mon, 21 Dec 2026 16:58:18 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PLXVYUW14MmwxRXJsUkliR09SS3JVejhRVThvdUx1Y01aNWFhY3ZYTllMcllFSXNoWkxORV9sWXcwYUVPeWc5cmN1NlA0djdIdUV5Zg?oc=5" target="_blank">BlackRock Spot Bitcoin ETF Short Interest Hits 4.2%, Highest Since Listing - bloomingbit</a>
-        <div class="news-meta">Mon, 21 Dec 2026 05:07:34 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPUG5xaGlEY082WkNudVI2dkxxdWFFV3p2UHExMFJhZ3lMTnR5TXBnOFhjRlhOZkZneDFUUTFBcXR1WGstdFN1b293NUdJcUktYm5WaTRLMGZLSldvR25uWklzcUhOOHV6d3JlOV9vUzEydFI1T0RVTS1pQ0NPUzdUVmlONmdVSjlsQVlrZ3psRG9KdlRnR19tU3dGMEtmdjA?oc=5" target="_blank">3 Best Vanguard Sector ETFs to Consider — One Offers 33% Upside - TipRanks</a>
+        <div class="news-meta">Mon, 21 Dec 2026 16:58:09 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxOSjRDUHFaQ0JyaHVGWVFSc2hBd3hEZW9KVEtfb1NUQ2VEb2djV2J2VzFYOU81RkxnX0ZwN1ZPQ1FORHJic3I5RUpESUtHUG43VTRadnk3MGY3YkN6SkJfV1hvM09iUVhGV2R0VmM3WVgzZXRPcm9oMzJxdnJGdmRkelp2RDFfdHotWWxidmZudUJPdU5jNmRUbGxUSGg?oc=5" target="_blank">Vanguard Small-Cap ETF To Go Ex-Dividend On December 22nd, 2026 With 1.0832 USD Dividend Per Share - Moomoo</a>
-        <div class="news-meta">Mon, 21 Dec 2026 04:57:25 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOamZIY0FLNlZmYnh1ejI2U05KaERWSUZtWGZXczZERlphcUZXcHIwQzB0OXI3VkxsWkgxTmNkandIX2g0emFVX3l1MU9oOEdUMng5bnM1bHhzODBzNkE1a192VDh2aUJ5d1NQdVZMakUxTEFxcFF3NXRFUFk5a0YtWXl2QWlzRzF5Y2xneEtaTmRoVDdaakpneUR3OFpIMEE?oc=5" target="_blank">BlackRock Capital Appreciation V.I. Fund Q3 2026 Commentary - Seeking Alpha</a>
+        <div class="news-meta">Mon, 21 Dec 2026 15:40:00 GMT</div>
       </div>
     
       <div class="news-item">
-        <a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb2Z0cmNzelJmWW9RcGxKR3l3SmdzYkJjM3RrX183UEl5YzZVbS1jeTdHVGlUTWpJUkk0WFd5bkRkYTlzUXdTZmIxY3J3c2YySTI4NnZGZFcxaEQyVXpxSFZkSkhSYXItRUxYVGk3Rmdka1lMLUhWUU9kY05PaFpFaHdHRW5kc2Ntd3puZ29KNlVLZnJGUXBsUTVNcWJkeVJ6VlFYLUdpNmg5cTV0X0xZUld0REdoWUpHYVkwMUJQWTljWWZzUGFCTnZtUF95MFRBWVRXb0VOWG50dw?oc=5" target="_blank">Vanguard All-World ex-US Shares Index ETF Files Supplementary Prospectus Reflecting Director Changes - Kalkine</a>
-        <div class="news-meta">Mon, 21 Dec 2026 03:37:24 GMT</div>
+        <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPc2ZyVEV4VERJMHB1OXh5MXlSYkxpd3BhMEFrWk9hQmlTUERYS1pLNmI0TzRtelpWSUYzNGM5cElEazFKME1VMlJuTzlZbjNxa0NkM3ZmM0c3Q0FNamJhWHJjY29nUGtmVlRiT0VlU1kxNV9HRFc2QXRLbTI3NkZlXzRLM2twYWdwNTJVZ0tmaXFLTGRibVpPaXluQQ?oc=5" target="_blank">Fidelity Investment Grade Bond Fund Q3 2026 Commentary (FBNDX) - Seeking Alpha</a>
+        <div class="news-meta">Mon, 21 Dec 2026 15:35:00 GMT</div>
       </div>
     
   </div>
@@ -888,7 +888,7 @@
 </div>
 
 <footer>
-  글로벌 마켓 대시보드 · 데이터 페치: 2026-12-21 16:50:33 (KST)
+  글로벌 마켓 대시보드 · 데이터 페치: 2026-12-22 02:51:24 (KST)
   · Sources: Yahoo Finance (~15분 지연), Naver Finance, CNN, Google News RSS · Powered by Claude
   · 수동 갱신 모드 — 자동 새로고침 비활성
 </footer>
