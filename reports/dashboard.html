@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<title>글로벌 마켓 대시보드 | 2026-12-26</title>
+<title>글로벌 마켓 대시보드 | 2026-12-27</title>
 <style>
   :root {
     --bg: #0d1117;
@@ -107,8 +107,8 @@
 <header>
   <h1>📊 글로벌 마켓 대시보드</h1>
   <div class="subtitle">
-    <span style="color:var(--accent);font-weight:500;">2026년 12월 26일 (토)</span>
-    · 데이터 페치: <strong style="color:#fff;">2026-12-26 17:32:46 KST</strong>
+    <span style="color:var(--accent);font-weight:500;">2026년 12월 27일 (일)</span>
+    · 데이터 페치: <strong style="color:#fff;">2026-12-27 00:14:19 KST</strong>
     · <span id="staleness" style="color:var(--muted);"></span>
   </div>
   <div class="market-status-bar">
@@ -152,7 +152,7 @@
 
 <script>
 (function() {
-  var fetched = new Date("2026-12-26T17:32:46.019934+09:00");
+  var fetched = new Date("2026-12-27T00:14:19.941108+09:00");
   var el = document.getElementById('staleness');
   if (!el) return;
   function update() {
@@ -188,7 +188,7 @@
 <div class="panel">
   <h3 style="margin-top:0;color:#fff;">📴 글로벌 시장 모두 마감 — 최근 마감값 기준</h3>
   
-    <div class="summary-card"><strong>증시</strong> 📴 현재 거래 중인 글로벌 시장이 없음. 아래는 최근 거래일 마감값 — S&P500 +0.74% · KOSPI +0.74% · NIKKEI -0.55% — 위험선호 강화</div>
+    <div class="summary-card"><strong>증시</strong> 📴 현재 거래 중인 글로벌 시장이 없음. 아래는 최근 거래일 마감값 — S&P500 +0.74% · KOSPI +0.44% · NIKKEI -0.55% — 위험선호 강화</div>
     <div class="summary-card"><strong>환율</strong> USD/KRW 1,332.78 (+nan%), EUR/USD 1.0704 (+0.28%).</div>
     <div class="summary-card"><strong>금리</strong> 미 10Y 5.032% (+0.4p).</div>
   
@@ -231,6 +231,11 @@
   <h3 style="margin-top:0;">주요 지수
     <span style="color:var(--muted);font-size:12px;font-weight:400;">(기준 시각은 한국시간(KST))</span>
     
+    <span style="background:rgba(63,185,80,0.15);color:var(--up);border:1px solid rgba(63,185,80,0.3);
+                 font-size:11px;padding:2px 8px;border-radius:3px;margin-left:8px;">
+      🔴 LIVE (한국투자증권 OpenAPI)
+    </span>
+    
   </h3>
   <table>
     <thead><tr><th>지수</th><th class="num">현재</th><th class="num">변동</th><th class="num">변동%</th><th>방향</th><th class="num">기준(KST)</th></tr></thead>
@@ -239,25 +244,25 @@
       <tr>
         <td>
           KOSPI
-          
+          <span style="color:var(--up);font-size:10px;">🔴</span>
         </td>
-        <td class="num">5,262.06</td>
-        <td class="num up">+38.62</td>
-        <td class="num up">+0.74%</td>
+        <td class="num">5,246.43</td>
+        <td class="num up">+22.99</td>
+        <td class="num up">+0.44%</td>
         <td class="up">▲</td>
-        <td class="num neutral" style="font-size:12px;">12-24 14:55</td>
+        <td class="num neutral" style="font-size:12px;">12-27 00:14</td>
       </tr>
     
       <tr>
         <td>
           KOSDAQ
-          
+          <span style="color:var(--up);font-size:10px;">🔴</span>
         </td>
-        <td class="num">738.22</td>
-        <td class="num down">-2.31</td>
-        <td class="num down">-0.31%</td>
+        <td class="num">737.23</td>
+        <td class="num down">-3.30</td>
+        <td class="num down">-0.45%</td>
         <td class="down">▼</td>
-        <td class="num neutral" style="font-size:12px;">12-24 14:55</td>
+        <td class="num neutral" style="font-size:12px;">12-27 00:14</td>
       </tr>
     
       <tr>
@@ -418,16 +423,16 @@
       
         <tr>
           <td>비트코인 (BTC)</td>
-          <td class="num">$49,119</td>
-          <td class="num down">-1.48%</td>
-          <td class="num neutral" style="font-size:11px;">12-26 17:30</td>
+          <td class="num">$49,339</td>
+          <td class="num down">-1.04%</td>
+          <td class="num neutral" style="font-size:11px;">12-27 00:10</td>
         </tr>
       
         <tr>
           <td>이더리움 (ETH)</td>
-          <td class="num">$1,566</td>
-          <td class="num down">-1.35%</td>
-          <td class="num neutral" style="font-size:11px;">12-26 17:30</td>
+          <td class="num">$1,577</td>
+          <td class="num down">-0.67%</td>
+          <td class="num neutral" style="font-size:11px;">12-27 00:10</td>
         </tr>
       
       </tbody>
@@ -660,7 +665,7 @@
 
 <div class="panel">
   <h3 style="margin-top:0;">SPY 옵션 (만기: 2026-12-28)
-    <span style="color:var(--muted);font-size:12px;font-weight:400;">· 기준(KST): 2026-12-26 17:33</span>
+    <span style="color:var(--muted);font-size:12px;font-weight:400;">· 기준(KST): 2026-12-27 00:14</span>
   </h3>
   <table>
     <thead><tr><th>항목</th><th class="num">값</th></tr></thead>
@@ -723,53 +728,168 @@
   
   <div class="panel">
     <h3 style="margin-top:0;">산업종합
-      <span style="color:var(--muted);font-size:11px;font-weight:400;">· 0건 · 최근 3일</span>
+      <span style="color:var(--muted);font-size:11px;font-weight:400;">· 5건 · 최근 3일</span>
     </h3>
     
-      <div class="news-item neutral">최근 3일간 관련 뉴스 없음</div>
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWXdaVllXZmoyTVJ2TlY4ZTV2VS1icXNSU212d21EajdVQVdITU9WV2RTZmM0M2phRUIxX3d4bUpUWTJTem5vbUI2eWpaX2F1SkR2TUZCenNvUW96TFE?oc=5" target="_blank">중국 "미국, 반도체 수출통제법 시행하면 단호히 반격" - YTN</a>
+        <div class="news-meta">Sat, 26 Dec 2026 14:13:00 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DQng5cUE4aFoyMnNTbm52ZUJWMmZBWjRwU2RnRGZmUnJaNmNxa2IzYUUxYUJ6bTR5dVFqUjBHRlJlWEZFY3p1T3U2MA?oc=5" target="_blank">주연창 특별시의원, 여수~순천 고속도로 신설 및 광주~순천 구간 선형개량 촉구 > 뉴스 - 더코리아</a>
+        <div class="news-meta">Sat, 26 Dec 2026 13:10:12 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE1nNkxHa3V3M3NwVy02UUU4aEVHZWR5cWI5TW5OWHdsZlVNV0JRTWV6T2R2Nmp5YjJzRThsMFpJUllUbTc0MmRyYjJQUjY1Ti1lSmdxTk8zcXN6eHdmVVUzTXJreGNieHZnc0RCZHhTWjY1cXB4aXNIc9IBeEFVX3lxTE1nNkxHa3V3M3NwVy02UUU4aEVHZWR5cWI5TW5OWHdsZlVNV0JRTWV6T2R2Nmp5YjJzRThsMFpJUllUbTc0MmRyYjJQUjY1Ti1lSmdxTk8zcXN6eHdmVVUzTXJreGNieHZnc0RCZHhTWjY1cXB4aXNIcw?oc=5" target="_blank">미중 AI 패권 경쟁, 반도체 넘어 학습 데이터로…美 업체들 中 철수 - 뉴시스</a>
+        <div class="news-meta">Sat, 26 Dec 2026 12:58:24 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE82NHA3eHlDaVd5U1VlTURyZk50U3FNZUdjX3BTemN2MDBjS0NTVkFTOGlEenBKcjZkWDZCdzFNaS1FQ0x3cTVBOWJHSQ?oc=5" target="_blank">이석주 특별시의원, “수도권 업체에 반도체 소재 다 내줄 판”…여수산단 연계 촉구 > 뉴스 - 더코리아</a>
+        <div class="news-meta">Sat, 26 Dec 2026 12:52:18 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9hdTMzdDRpMkVQenpWclNHdjl3bGgtZ3dYNk43Y2pTTmpsRVV2UDI4aERKQ2NHa0dJRzFwSVJ1QmZpdm1rdURSQ2diT1FrSGlSem43NnJ4X3JaVExCd0ptSllHS2haZGhrdDBySQ?oc=5" target="_blank">반도체 수출 비중 51.8% 첫 돌파…다른 품목과 격차 확대 - 센머니</a>
+        <div class="news-meta">Sat, 26 Dec 2026 12:25:00 GMT</div>
+      </div>
     
   </div>
   
   <div class="panel">
     <h3 style="margin-top:0;">M&A
-      <span style="color:var(--muted);font-size:11px;font-weight:400;">· 0건 · 최근 3일</span>
+      <span style="color:var(--muted);font-size:11px;font-weight:400;">· 5건 · 최근 3일</span>
     </h3>
     
-      <div class="news-item neutral">최근 3일간 관련 뉴스 없음</div>
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9oZEx3UlZtZ1ZMV2xIWHc4ZWRkd3Iwcm1zYzNiSXZLUTcxdXE5RURlMkY4d0ZWajMzem9rV0g0UGhKUXQ3X0VITW5OM1hreVN5YmFoTWV2NEdnTXJkVFBkVTllaFdpWjQxQ01mWWlzZjE?oc=5" target="_blank">위기마다 M&A 승부수로 판 뒤집은 한화, 방산·태양광 세계 정상 우뚝 By FinancialPost - Investing.com 한국어</a>
+        <div class="news-meta">Sat, 26 Dec 2026 04:32:00 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE9keXBnUDc3b0NUQ19mVGRWTU5wZ1JFbWdmd2IwSV9tM1pfTmlOczV3SkJyRzRVTGhoMjdJdzVWdlhvcENyamU3TmVldmk?oc=5" target="_blank">M&A 준비 기업, 온라인 공개 정보 정비가 먼저 - 한국AI부동산신문</a>
+        <div class="news-meta">Sat, 26 Dec 2026 02:10:17 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeTZlU0ZiRFNuMFREUFNrUmpfWU0yQzBmMG1WS21HVDhLeGZRS195RzdIQk83QW9EVWozcVdyLW4wU2NJdzJfVTNTcHUtbXRVNFhaTUUtWnVMeVnSAWBBVV95cUxQZWQxbDRvcmpqUDBEdm9EWVl4VmwzOUM2T1E5cFJTTW1qaTdwS0QyOXZoaWYxdVJpYWlOV2FMME8wZEtXUDRIWjRnZy1hWXFPdlNqRVRVMktkNnZjTmZsN0o?oc=5" target="_blank">"올해 기술주 시장서 애플 선전 이유…AI투자 절제·주주환원" - 연합뉴스</a>
+        <div class="news-meta">Sat, 26 Dec 2026 02:02:25 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CMEdMODJ1WW5nTXdseXFHX1VpUGw2Y3F1bG5mMUNSU3doLTdxeW5ubmxXLVRwd0NWSC1MaElqbktjZVRYUmQ0MDBxMTRnYnlvbm1PY2dWQkhRN242ZnNranJQZk4?oc=5" target="_blank">혼다, 닛산 지분 인수 검토…전기차 배터리 협력 조건 - 서울경제TV</a>
+        <div class="news-meta">Sat, 26 Dec 2026 01:14:16 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE8xT25oM2ZqN0lYNmJ1YXU3dzNyOHA0QjZjNWI2SFQ5NEZZdllWUWtRZmk1UFhnSVJTb3VYZkFsdkhQT21YVTh4TjhLUE5Vem5NNldIVFpYcEtvQTBDTXNWSXQwNUFQaXpTakxxRDdJd0Q?oc=5" target="_blank">[NPL NEWS] 금융위, 대부업권 NPL 매입 쿼터제 도입…새도약기금 매입가격 상향·1조원 추가 매각 추진 - https://www.thedailyeconomy.kr/</a>
+        <div class="news-meta">Sat, 26 Dec 2026 00:45:00 GMT</div>
+      </div>
     
   </div>
   
   <div class="panel">
     <h3 style="margin-top:0;">보험사
-      <span style="color:var(--muted);font-size:11px;font-weight:400;">· 0건 · 최근 3일</span>
+      <span style="color:var(--muted);font-size:11px;font-weight:400;">· 5건 · 최근 3일</span>
     </h3>
     
-      <div class="news-item neutral">최근 3일간 관련 뉴스 없음</div>
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDNG5qT0J1Y2ZCSk0wYjBRUFN5S0JjWWJxVUx4V0RVdmlsWlRfSnBVMHJZSjAwZUQ1bDM5alJkLTY1ZFQ0QS1XQVRGdw?oc=5" target="_blank">박진영 신한은행 11득점·7리바운드…팀은 삼성생명에 패배 - 재경일보</a>
+        <div class="news-meta">Sat, 26 Dec 2026 14:04:21 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3T0I2TjBGUURXVU1wcnNLSTY2SkxGamswS2hubHRMZVlBMHFGZVJWSU4wYUpIT3gtNjF2eGdoZ0FsYVg2UFp2OEgyb1duT0dKaC1pRjlwckpMdzBTTXRBMjFmVUFtdGlz?oc=5" target="_blank">삼성생명·현대해상, 보험업법 위반으로 금융당국 제재 - 보험매일</a>
+        <div class="news-meta">Sat, 26 Dec 2026 07:08:26 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLbFM0cEdDM2VyNnBORHhhZkIzT05BRlpaTExDUkw3YUNuRzZ0XzVVSEdIc2w4RFpZb3JaN0hhczI2X19pMmtvcUVVM0JhSzNyTHZPMk40VXQ0T1ZQTjY3VnRNX0hRdi1q?oc=5" target="_blank">동양생명, '2026년 1사1교 금융교육' 성료 - 보험매일</a>
+        <div class="news-meta">Sat, 26 Dec 2026 04:38:19 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE11WGtsUGNmeGtva3YzM3MyYlgtTWVUd2EzMWd3SHBkMmpsRVpQTFhVb3d0R2d5MHEwNS16NHJNOVVGLTViWUJqZTZtYmYzTzg2V18xQWY3eFJSbEx3S1FvcFM1SU95eXE1RkhrYXpPVi1WMVVES3NV?oc=5" target="_blank">[BK 리뷰] ‘신한은행에 또 이겼다’ 삼성생명, 신한은행 상대로 12연승 질주 성공! - 바스켓코리아</a>
+        <div class="news-meta">Sat, 26 Dec 2026 04:36:09 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VcFplR0w0MGZsWk0xaXJHd3RvY09hdkVJT2lTd2k4NFhINmVKMlZpZTRSdGthRzA0UVlGV0wzWkFkMEhCY1ZWUnFkdWJ0cGE0Ql9QMVIwU05vdWlnSkdhRkhQMjI1WGww?oc=5" target="_blank">롯데손보, '금융권 장애인 고용 JOB아라 아이디어 챌린지' 최우수상 - 보험매일</a>
+        <div class="news-meta">Sat, 26 Dec 2026 04:27:09 GMT</div>
+      </div>
     
   </div>
   
   <div class="panel">
     <h3 style="margin-top:0;">한화그룹
-      <span style="color:var(--muted);font-size:11px;font-weight:400;">· 0건 · 최근 3일</span>
+      <span style="color:var(--muted);font-size:11px;font-weight:400;">· 5건 · 최근 3일</span>
     </h3>
     
-      <div class="news-item neutral">최근 3일간 관련 뉴스 없음</div>
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXamUwUmR3MFA1QjNKcHU5UnVXVy1wdUcyb2s1dzFIYUliVldQRTNOMWFsaG02VUNpaVY1SjlsS2h0MzJ2QURKZkN0Y1hNMlgwZzdPQ0Z4VXdlMjF4QXhuVEc0S3ZHeC14?oc=5" target="_blank">생명보험주 종목별 온도차…한화생명 3%대 상승, 미래에셋생명 9%대 하락 - CBC뉴스</a>
+        <div class="news-meta">Sat, 26 Dec 2026 00:35:00 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE1GZHczZG03eWNockpNazRPSXZsRUlCejJmcUVveWtkakl1N3FSUG9wTXd5Z0JjRVNiVDRzZG11VUk2MDZTUVBvaXg5OVBmZUtkYzFuakF4Wl9Oa1BPWkZvdG5aUEFWeEVLeGpWX2VNZEdsZXcxWUgtetIBeEFVX3lxTE1GZHczZG03eWNockpNazRPSXZsRUlCejJmcUVveWtkakl1N3FSUG9wTXd5Z0JjRVNiVDRzZG11VUk2MDZTUVBvaXg5OVBmZUtkYzFuakF4Wl9Oa1BPWkZvdG5aUEFWeEVLeGpWX2VNZEdsZXcxWUgteg?oc=5" target="_blank">한화생명, 임직원 63% AI에이전트 직접 제작…업무 혁신 속도 - 뉴시스</a>
+        <div class="news-meta">Sat, 26 Dec 2026 00:00:00 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KT3JmTE5PYWVnOHRHSnZBeS1fNlpXN1JYYkRhaXgtQlZUMnBBV3FQRHA0MFJ6c2xVM2JJM0w4czFwcFd3Zi1KbkRHM3hCdmRZX1Y3ZFBjMl9fSFp0UUVpZXBpdS1VZw?oc=5" target="_blank">[K-방산 AtoZ] 독일 장갑차보다 비쌌는데…호주軍 평가표로 본 한화 '레드백' 저력 - 더구루</a>
+        <div class="news-meta">Sat, 26 Dec 2026 15:00:19 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QWkhGUHpQVXNVQ1JhdUxFQWxISW9PTG5QbkNYN2FLaFFMZm90cHFQTEl6Mm1BRHhqa1kydEkxLWF3Zi1fQmd3S1dGTWZqYmxoQzNKeVRyQjQtYUdGR2J4bnVHSHV3Q0pI?oc=5" target="_blank">성탄절 거제 한화오션서 40대 노동자 추락 숨져…노조 전사 작업중지 - 공감신문</a>
+        <div class="news-meta">Sat, 26 Dec 2026 11:21:35 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yczRPTTJwLU5Dd1hlaW5ETWV4NkJvQTJseEZRbVNOeVd4Ylp1VGRSNmJ1am1xOWlxa2ZDYURzZ1RhQWNRSTIta05GTTFXN2NRbkpCNlp2RUdUb0hIek1hZA?oc=5" target="_blank">성탄절 한화오션 거제조선소에서 40대 또 추락사 - 해양통신</a>
+        <div class="news-meta">Sat, 26 Dec 2026 11:06:52 GMT</div>
+      </div>
     
   </div>
   
   <div class="panel">
     <h3 style="margin-top:0;">해외운용사
-      <span style="color:var(--muted);font-size:11px;font-weight:400;">· 0건 · 최근 3일</span>
+      <span style="color:var(--muted);font-size:11px;font-weight:400;">· 5건 · 최근 3일</span>
     </h3>
     
-      <div class="news-item neutral">최근 3일간 관련 뉴스 없음</div>
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdnlNZVRZYzRLT1NSWm5Pa05fSW95Q2FlVy1GcVpjcm5lNTQ3YkZxVk5mV1RIaDVTdVd5ZGM1alRaQkhzandUdEs0eW0xQ01zX0M1enlzeUw4Y2pQTnU5dnZ2WmhmbnJnY0VfckcyYXJFMFRPZDdhUzRjOFllQ0hKMFZiTENhNVM3N1lYNmxWSUNrNXhLUUNuYlJ1VmNsVkV2S3M5TWQ4LVBPVlZ2a0ducGpNaDk5c2V0bU9WS25DS3U?oc=5" target="_blank">Bitcoin ETFs Attract $281.7 Million on Christmas Eve but December Outflows Remain Near $1.7 Billion - FinanceFeeds</a>
+        <div class="news-meta">Sat, 26 Dec 2026 14:16:10 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTVZVZ19qSVAzVEs2ZFVEN0xubnk2TTJTSFdMTE5wU3cxaW92eGo0TUZEaXpoNTZxZTNmLXo4SXhVVnBPajBWRDVCdnJyTDFuYzZuMGM5Z0ZKUHRtY0pScHozc0ZXcnpuU2dYbFJxb295QURXdVhOeDdLRk85UG1ZcWlJeC1YaFht?oc=5" target="_blank">INSTITUTIONAL | BlackRock Commands ~90% of Overnight Bitcoin ETF Trading in December 2026 - BitKE</a>
+        <div class="news-meta">Sat, 26 Dec 2026 13:00:11 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE56RWlRUnY1UVB1YjNyZl9RSlo2U1VaS1BvcVhKakNLRC1zekMtd0hYVzM0ZUpaUXRzM0x5TTVKbjM0aG56UmExM0hQSDQzU00teng4cThmZ2RneEQ0UWp5N2VDMVlDcmNaajlmSWpNQmhoMDZQdzFfMlByVHg?oc=5" target="_blank">BlackRock’s ETHB drew $619M while its ETHA lost $1.77B in 2026 - Cryptopolitan</a>
+        <div class="news-meta">Sat, 26 Dec 2026 12:55:14 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc3g3VE5BaFVjMzRvLUJ2NUppUkN1d3Z4cThmNExtZVVtMGp3c0JSQ0NGRWt5LU96NVdsVF9FOVczTzFSdkdzM24wZHFscjNGRU81SmNlN29ubFd4NVlGaFl3RXRtUUVyeGN6QW9XRWRFRXpXUVRBdzZSS19FMjFKc1JGbVdYakgwTW1XZjl3X3BEazFFdGdWZDJweXZaOXgzVW5FTFJDTzhrSTg?oc=5" target="_blank">Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT - CryptoSlate</a>
+        <div class="news-meta">Sat, 26 Dec 2026 12:00:31 GMT</div>
+      </div>
+    
+      <div class="news-item">
+        <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHk1aWxzRFNTUzM4UzZDbUdibi01cUEyMEdLTkpsSFplQkhrZDVITXp3ajBob1U5TVVndkZ2T1FfT05RaUh2WFdmUUxqQ2E4U25mN2xMdnZqbWgxeUwtbnZKN05JQ0VSRkJsNENXV2tCN2lSajZFeXoyeUJ5NjFDWHY0ZzNXR1RZem5JYWRSendEN1pDQlBLUjVQNXJjMUh2QnNKTzZ2QVVtUQ?oc=5" target="_blank">BlackRock’s IBIT took 87.8% of overnight Bitcoin ETF dollar volume through Dec. 23 - PrimeXBT</a>
+        <div class="news-meta">Sat, 26 Dec 2026 11:02:09 GMT</div>
+      </div>
     
   </div>
   
 </div>
 
 <footer>
-  글로벌 마켓 대시보드 · 데이터 페치: 2026-12-26 17:32:46 (KST)
+  글로벌 마켓 대시보드 · 데이터 페치: 2026-12-27 00:14:19 (KST)
   · Sources: Yahoo Finance (~15분 지연), Naver Finance, CNN, Google News RSS · Powered by Claude
   · 수동 갱신 모드 — 자동 새로고침 비활성
 </footer>
